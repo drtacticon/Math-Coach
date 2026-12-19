@@ -3,11 +3,11 @@
   const body = document.body;
   const day = body.dataset.courseDay;
   const grade = body.dataset.courseGrade || '6';
-  const home = new URL('grades/grade-6/', base);
+  const courseRoot = level => ['7','8'].includes(level) ? 'grades/grade-' + level + '/' : '';
   const active = sessionStorage.getItem('mc-teacher') === '1';
   const view = body.dataset.courseView;
   const assessments = new Set(['015','030','045','060','075','090','105','120','135','140']);
-  const practice = n => new URL('practice/day-' + n + '.html', base).href;
+  const practice = n => new URL(courseRoot(grade) + 'practice/day-' + n + '.html', base).href;
   if (!active && view === 'assessment') {
     location.replace(practice(day));
     return;
@@ -238,8 +238,8 @@
       const entry = document.cookie.split('; ').find(x => x.startsWith(cookie+'='));
       const saved = JSON.parse(decodeURIComponent(entry?.slice(cookie.length+1) || 'null'));
       if (saved?.subject === 'math' && /^[3-8]$/.test(saved.grade) && /^(000|0[0-9]{2}|1[0-3][0-9]|140)$/.test(saved.day)) {
-        const path = saved.day === '000' ? 'grades/grade-' + saved.grade + '/#day-000' :
-          saved.grade === '6' ? (saved.view === 'practice' ? 'practice/' : 'lessons/') + 'day-' + saved.day + '.html' : null;
+        const path = saved.day === '000' ? 'grades/grade-' + saved.grade + '/index.html#day-000' :
+          ['6','7','8'].includes(saved.grade) ? courseRoot(saved.grade) + (saved.view === 'practice' ? 'practice/' : 'lessons/') + 'day-' + saved.day + '.html' : null;
         if (path) { location.assign(new URL(path,base)); return; }
       }
     } catch {}

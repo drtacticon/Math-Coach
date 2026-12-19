@@ -115,8 +115,9 @@
   }
   const day = document.querySelector('[data-day]');
   try {
-    if (day) localStorage.setItem('math-coach-day', day.dataset.day);
-    const saved = Number(localStorage.getItem('math-coach-day'));
+    const resumeKey = 'math-coach-day' + (['7','8'].includes(document.body.dataset.courseGrade) ? '-' + document.body.dataset.courseGrade : '');
+    if (day) localStorage.setItem(resumeKey, day.dataset.day);
+    const saved = Number(localStorage.getItem(resumeKey));
     const resume = document.querySelector('[data-resume]');
     if (resume && Number.isInteger(saved) && saved >= 1 && saved <= 140) {
       const courseBase = document.querySelector('[data-course-base]')?.dataset.courseBase || '';
