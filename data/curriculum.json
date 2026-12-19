@@ -10167,7 +10167,7 @@
         {
           "q": "Find |-5| and explain what it measures.",
           "a": "5; the distance from -5 to zero",
-          "steps": "Locate the given number and zero. -5 → 0 Count the distance between them. 0 − (-5) = 5 Write the distance with absolute-value bars. |-5| = 5 units",
+          "steps": "State the formula. Distance from zero = |x| Locate the given number and zero. -5 → 0 Count the distance between them. 0 − (-5) = 5 Write the distance with absolute-value bars. |-5| = 5 units",
           "std": "6.NS.C.7c, 6.NS.C.7d",
           "family": "absolute",
           "level": 2,
@@ -10177,6 +10177,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Distance from zero = |x|",
             "Locate the given number and zero. -5 → 0",
             "Count the distance between them. 0 − (-5) = 5",
             "Write the distance with absolute-value bars. |-5| = 5 units"
@@ -10186,7 +10187,7 @@
         {
           "q": "Find |-3| and explain what it measures.",
           "a": "3; the distance from -3 to zero",
-          "steps": "Locate the given number and zero. -3 → 0 Count the distance between them. 0 − (-3) = 3 Write the distance with absolute-value bars. |-3| = 3 units",
+          "steps": "State the formula. Distance from zero = |x| Locate the given number and zero. -3 → 0 Count the distance between them. 0 − (-3) = 3 Write the distance with absolute-value bars. |-3| = 3 units",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.NS.C.7c, 6.NS.C.7d",
@@ -10197,6 +10198,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Distance from zero = |x|",
             "Locate the given number and zero. -3 → 0",
             "Count the distance between them. 0 − (-3) = 3",
             "Write the distance with absolute-value bars. |-3| = 3 units"
@@ -10443,7 +10445,7 @@
         {
           "q": "Find |-7| and explain what it measures.",
           "a": "7; the distance from -7 to zero",
-          "steps": "Locate the given number and zero. -7 → 0 Count the distance between them. 0 − (-7) = 7 Write the distance with absolute-value bars. |-7| = 7 units",
+          "steps": "State the formula. Distance from zero = |x| Locate the given number and zero. -7 → 0 Count the distance between them. 0 − (-7) = 7 Write the distance with absolute-value bars. |-7| = 7 units",
           "std": "6.NS.C.7c, 6.NS.C.7d",
           "family": "absolute",
           "level": 2,
@@ -10453,6 +10455,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Distance from zero = |x|",
             "Locate the given number and zero. -7 → 0",
             "Count the distance between them. 0 − (-7) = 7",
             "Write the distance with absolute-value bars. |-7| = 7 units"
@@ -11471,7 +11474,7 @@
         {
           "q": "Find the distance between A(-4, 5) and B(4, 5).",
           "a": "8 units",
-          "steps": "The y-coordinates match, so the segment is horizontal. y = 5 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-4)| Evaluate the distance in units. d = 8 units",
+          "steps": "State the formula. Distance = |difference in the coordinate that changes| The y-coordinates match, so the segment is horizontal. y = 5 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-4)| Evaluate the distance in units. d = 8 units",
           "std": "6.NS.C.8",
           "family": "distance",
           "level": 2,
@@ -11482,6 +11485,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Distance = |difference in the coordinate that changes|",
             "The y-coordinates match, so the segment is horizontal. y = 5 at both endpoints",
             "Subtract the x-coordinates and take the absolute value. d = |4 − (-4)|",
             "Evaluate the distance in units. d = 8 units"
@@ -11491,7 +11495,7 @@
         {
           "q": "Find the distance between A(-5, 6) and B(4, 6).",
           "a": "9 units",
-          "steps": "The y-coordinates match, so the segment is horizontal. y = 6 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-5)| Evaluate the distance in units. d = 9 units",
+          "steps": "State the formula. Distance = |difference in the coordinate that changes| The y-coordinates match, so the segment is horizontal. y = 6 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-5)| Evaluate the distance in units. d = 9 units",
           "response_type": "Worked numerical example",
           "diagram": "coordinate",
           "std": "6.NS.C.8",
@@ -11502,6 +11506,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Distance = |difference in the coordinate that changes|",
             "The y-coordinates match, so the segment is horizontal. y = 6 at both endpoints",
             "Subtract the x-coordinates and take the absolute value. d = |4 − (-5)|",
             "Evaluate the distance in units. d = 9 units"
@@ -11732,7 +11737,7 @@
         {
           "q": "Find the distance between A(-3, 4) and B(4, 4).",
           "a": "7 units",
-          "steps": "The y-coordinates match, so the segment is horizontal. y = 4 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-3)| Evaluate the distance in units. d = 7 units",
+          "steps": "State the formula. Distance = |difference in the coordinate that changes| The y-coordinates match, so the segment is horizontal. y = 4 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-3)| Evaluate the distance in units. d = 7 units",
           "response_type": "Worked numerical example",
           "diagram": "coordinate",
           "std": "6.NS.C.8",
@@ -11743,6 +11748,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Distance = |difference in the coordinate that changes|",
             "The y-coordinates match, so the segment is horizontal. y = 4 at both endpoints",
             "Subtract the x-coordinates and take the absolute value. d = |4 − (-3)|",
             "Evaluate the distance in units. d = 7 units"
@@ -14319,7 +14325,7 @@
         {
           "q": "Notebooks cost $5 each. A single delivery fee is $4. Write the total cost for n notebooks and find the cost for 4 notebooks.",
           "a": "C = 5n + 4; four notebooks cost $24",
-          "steps": "Define the unknown count and choose the requested input. n = number of notebooks; here n = 4 Multiply the price per notebook by the count. notebook cost = 5n; for n = 4: 5 × 4 = 20 dollars Add the single fixed fee. C = 5n + 4; for 4 notebooks: C = 20 + 4 Complete the calculation. C = 5(4) + 4 = 20 + 4 = 24",
+          "steps": "State the formula. Total cost = unit price × quantity + fixed fee Define the unknown count and choose the requested input. n = number of notebooks; here n = 4 Multiply the price per notebook by the count. notebook cost = 5n; for n = 4: 5 × 4 = 20 dollars Add the single fixed fee. C = 5n + 4; for 4 notebooks: C = 20 + 4 Complete the calculation. C = 5(4) + 4 = 20 + 4 = 24",
           "std": "6.EE.A.2a, 6.EE.B.6",
           "family": "write",
           "level": 2,
@@ -14330,6 +14336,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity + fixed fee",
             "Define the unknown count and choose the requested input. n = number of notebooks; here n = 4",
             "Multiply the price per notebook by the count. notebook cost = 5n; for n = 4: 5 × 4 = 20 dollars",
             "Add the single fixed fee. C = 5n + 4; for 4 notebooks: C = 20 + 4",
@@ -14340,7 +14347,7 @@
         {
           "q": "Notebooks cost $6 each. A single delivery fee is $5. Write the total cost for n notebooks and find the cost for 4 notebooks.",
           "a": "C = 6n + 5; four notebooks cost $29",
-          "steps": "Define the unknown count and choose the requested input. n = number of notebooks; here n = 4 Multiply the price per notebook by the count. notebook cost = 6n; for n = 4: 6 × 4 = 24 dollars Add the single fixed fee. C = 6n + 5; for 4 notebooks: C = 24 + 5 Complete the calculation. C = 6(4) + 5 = 24 + 5 = 29",
+          "steps": "State the formula. Total cost = unit price × quantity + fixed fee Define the unknown count and choose the requested input. n = number of notebooks; here n = 4 Multiply the price per notebook by the count. notebook cost = 6n; for n = 4: 6 × 4 = 24 dollars Add the single fixed fee. C = 6n + 5; for 4 notebooks: C = 24 + 5 Complete the calculation. C = 6(4) + 5 = 24 + 5 = 29",
           "response_type": "Worked numerical example",
           "std": "6.EE.A.2a, 6.EE.B.6",
           "family": "write",
@@ -14351,6 +14358,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity + fixed fee",
             "Define the unknown count and choose the requested input. n = number of notebooks; here n = 4",
             "Multiply the price per notebook by the count. notebook cost = 6n; for n = 4: 6 × 4 = 24 dollars",
             "Add the single fixed fee. C = 6n + 5; for 4 notebooks: C = 24 + 5",
@@ -19296,7 +19304,7 @@
         {
           "q": "A shop charges $7 per notebook. Identify the input and output, write a cost rule, and find the cost of 5 notebooks. Make a table and graph the relationship.",
           "a": "C = 7n; n = 5 notebooks gives C = $35. The quantity n is independent and cost C is dependent.",
-          "steps": "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $7 per notebook. Total cost C depends on how many notebooks are chosen. cost = $7 × notebook quantity; C = 7n Substitute the chosen quantity and multiply. n = 5 → C = 7 × 5 = 35 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 0), (1, 7), (2, 14), (5, 35)",
+          "steps": "State the formula. Total cost = unit price × quantity Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $7 per notebook. Total cost C depends on how many notebooks are chosen. cost = $7 × notebook quantity; C = 7n Substitute the chosen quantity and multiply. n = 5 → C = 7 × 5 = 35 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 0), (1, 7), (2, 14), (5, 35)",
           "std": "6.EE.C.9",
           "family": "dependent",
           "level": 2,
@@ -19306,6 +19314,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity",
             "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks",
             "The price is fixed at $7 per notebook. Total cost C depends on how many notebooks are chosen. cost = $7 × notebook quantity; C = 7n",
             "Substitute the chosen quantity and multiply. n = 5 → C = 7 × 5 = 35 dollars",
@@ -19316,7 +19325,7 @@
         {
           "q": "A shop charges $4 per notebook plus a single $3 delivery fee. Identify the input and output, write a cost rule, and find the cost of 5 notebooks. Make a table and graph the relationship.",
           "a": "C = 4n + 3; n = 5 notebooks gives C = $23. The quantity n is independent and cost C is dependent.",
-          "steps": "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $4 per notebook. Total cost C depends on how many notebooks are chosen. cost = $4 × notebook quantity + $3 delivery; C = 4n + 3 Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 4 × 5 + 3 = 23 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 3), (1, 7), (2, 11), (5, 23)",
+          "steps": "State the formula. Total cost = unit price × quantity + fixed fee Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $4 per notebook. Total cost C depends on how many notebooks are chosen. cost = $4 × notebook quantity + $3 delivery; C = 4n + 3 Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 4 × 5 + 3 = 23 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 3), (1, 7), (2, 11), (5, 23)",
           "response_type": "Worked numerical example",
           "diagram": "coordinate",
           "std": "6.EE.C.9",
@@ -19327,6 +19336,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity + fixed fee",
             "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks",
             "The price is fixed at $4 per notebook. Total cost C depends on how many notebooks are chosen. cost = $4 × notebook quantity + $3 delivery; C = 4n + 3",
             "Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 4 × 5 + 3 = 23 dollars",
@@ -19548,7 +19558,7 @@
         {
           "q": "A shop charges $5 per notebook. Identify the input and output, write a cost rule, and find the cost of 5 notebooks. Make a table and graph the relationship.",
           "a": "C = 5n; n = 5 notebooks gives C = $25. The quantity n is independent and cost C is dependent.",
-          "steps": "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $5 per notebook. Total cost C depends on how many notebooks are chosen. cost = $5 × notebook quantity; C = 5n Substitute the chosen quantity and multiply. n = 5 → C = 5 × 5 = 25 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 0), (1, 5), (2, 10), (5, 25)",
+          "steps": "State the formula. Total cost = unit price × quantity Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $5 per notebook. Total cost C depends on how many notebooks are chosen. cost = $5 × notebook quantity; C = 5n Substitute the chosen quantity and multiply. n = 5 → C = 5 × 5 = 25 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 0), (1, 5), (2, 10), (5, 25)",
           "std": "6.EE.C.9",
           "family": "tablegraph",
           "level": 2,
@@ -19559,6 +19569,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity",
             "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks",
             "The price is fixed at $5 per notebook. Total cost C depends on how many notebooks are chosen. cost = $5 × notebook quantity; C = 5n",
             "Substitute the chosen quantity and multiply. n = 5 → C = 5 × 5 = 25 dollars",
@@ -19569,7 +19580,7 @@
         {
           "q": "A shop charges $6 per notebook plus a single $5 delivery fee. Identify the input and output, write a cost rule, and find the cost of 5 notebooks. Make a table and graph the relationship.",
           "a": "C = 6n + 5; n = 5 notebooks gives C = $35. The quantity n is independent and cost C is dependent.",
-          "steps": "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $6 per notebook. Total cost C depends on how many notebooks are chosen. cost = $6 × notebook quantity + $5 delivery; C = 6n + 5 Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 6 × 5 + 5 = 35 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 5), (1, 11), (2, 17), (5, 35)",
+          "steps": "State the formula. Total cost = unit price × quantity + fixed fee Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $6 per notebook. Total cost C depends on how many notebooks are chosen. cost = $6 × notebook quantity + $5 delivery; C = 6n + 5 Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 6 × 5 + 5 = 35 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 5), (1, 11), (2, 17), (5, 35)",
           "response_type": "Worked numerical example",
           "diagram": "coordinate",
           "std": "6.EE.C.9",
@@ -19580,6 +19591,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity + fixed fee",
             "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks",
             "The price is fixed at $6 per notebook. Total cost C depends on how many notebooks are chosen. cost = $6 × notebook quantity + $5 delivery; C = 6n + 5",
             "Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 6 × 5 + 5 = 35 dollars",
@@ -19794,7 +19806,7 @@
         {
           "q": "A shop charges $7 per notebook. Identify the input and output, write a cost rule, and find the cost of 5 notebooks. Make a table and graph the relationship.",
           "a": "C = 7n; n = 5 notebooks gives C = $35. The quantity n is independent and cost C is dependent.",
-          "steps": "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $7 per notebook. Total cost C depends on how many notebooks are chosen. cost = $7 × notebook quantity; C = 7n Substitute the chosen quantity and multiply. n = 5 → C = 7 × 5 = 35 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 0), (1, 7), (2, 14), (5, 35)",
+          "steps": "State the formula. Total cost = unit price × quantity Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $7 per notebook. Total cost C depends on how many notebooks are chosen. cost = $7 × notebook quantity; C = 7n Substitute the chosen quantity and multiply. n = 5 → C = 7 × 5 = 35 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 0), (1, 7), (2, 14), (5, 35)",
           "std": "6.EE.C.9",
           "family": "dependent",
           "level": 2,
@@ -19804,6 +19816,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity",
             "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks",
             "The price is fixed at $7 per notebook. Total cost C depends on how many notebooks are chosen. cost = $7 × notebook quantity; C = 7n",
             "Substitute the chosen quantity and multiply. n = 5 → C = 7 × 5 = 35 dollars",
@@ -19814,7 +19827,7 @@
         {
           "q": "A shop charges $4 per notebook plus a single $3 delivery fee. Identify the input and output, write a cost rule, and find the cost of 5 notebooks. Make a table and graph the relationship.",
           "a": "C = 4n + 3; n = 5 notebooks gives C = $23. The quantity n is independent and cost C is dependent.",
-          "steps": "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $4 per notebook. Total cost C depends on how many notebooks are chosen. cost = $4 × notebook quantity + $3 delivery; C = 4n + 3 Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 4 × 5 + 3 = 23 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 3), (1, 7), (2, 11), (5, 23)",
+          "steps": "State the formula. Total cost = unit price × quantity + fixed fee Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks The price is fixed at $4 per notebook. Total cost C depends on how many notebooks are chosen. cost = $4 × notebook quantity + $3 delivery; C = 4n + 3 Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 4 × 5 + 3 = 23 dollars Pair each quantity with its total cost. Plot quantity horizontally and cost vertically. (0, 3), (1, 7), (2, 11), (5, 23)",
           "response_type": "Worked numerical example",
           "diagram": "coordinate",
           "std": "6.EE.C.9",
@@ -19825,6 +19838,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Total cost = unit price × quantity + fixed fee",
             "Choose the notebook quantity as the independent variable. Use five notebooks as the numerical input. n = 5 notebooks",
             "The price is fixed at $4 per notebook. Total cost C depends on how many notebooks are chosen. cost = $4 × notebook quantity + $3 delivery; C = 4n + 3",
             "Substitute the chosen quantity and multiply, then add the fixed delivery fee. n = 5 → C = 4 × 5 + 3 = 23 dollars",
@@ -22424,7 +22438,7 @@
         {
           "q": "Pack A has 3 notebooks for $15. Find the price per notebook.",
           "a": "$5 per notebook",
-          "steps": "Put cost over the number of notebooks. unit price = $15 ÷ 3 notebooks Divide to find the cost for one notebook. 15 ÷ 3 = 5 dollars per notebook",
+          "steps": "State the formula. Unit price = total cost ÷ quantity Put cost over the number of notebooks. unit price = $15 ÷ 3 notebooks Divide to find the cost for one notebook. 15 ÷ 3 = 5 dollars per notebook",
           "std": "6.RP.A.2, 6.RP.A.3b",
           "family": "rate",
           "level": 2,
@@ -22435,6 +22449,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Unit price = total cost ÷ quantity",
             "Put cost over the number of notebooks. unit price = $15 ÷ 3 notebooks",
             "Divide to find the cost for one notebook. 15 ÷ 3 = 5 dollars per notebook"
           ],
@@ -22443,7 +22458,7 @@
         {
           "q": "Pack A has 3 notebooks for $18. Find the price per notebook.",
           "a": "$6 per notebook",
-          "steps": "Put cost over the number of notebooks. unit price = $18 ÷ 3 notebooks Divide to find the cost for one notebook. 18 ÷ 3 = 6 dollars per notebook",
+          "steps": "State the formula. Unit price = total cost ÷ quantity Put cost over the number of notebooks. unit price = $18 ÷ 3 notebooks Divide to find the cost for one notebook. 18 ÷ 3 = 6 dollars per notebook",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.2, 6.RP.A.3b",
@@ -22455,6 +22470,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Unit price = total cost ÷ quantity",
             "Put cost over the number of notebooks. unit price = $18 ÷ 3 notebooks",
             "Divide to find the cost for one notebook. 18 ÷ 3 = 6 dollars per notebook"
           ]
@@ -22724,7 +22740,7 @@
         {
           "q": "Pack A has 3 notebooks for $9. Pack B has 4 notebooks for $16. Which is the better buy?",
           "a": "Pack A; $3 per notebook compared with $4",
-          "steps": "Put cost over the number of notebooks. unit price = $9 ÷ 3 notebooks Divide to find the cost for one notebook. 9 ÷ 3 = 3 dollars per notebook Find the unit price of Pack B using the same units. $16 ÷ 4 = $4 per notebook Compare the costs of one notebook. $3 < $4 → Pack A costs less per notebook",
+          "steps": "State the formula. Unit price = total cost ÷ quantity Put cost over the number of notebooks. unit price = $9 ÷ 3 notebooks Divide to find the cost for one notebook. 9 ÷ 3 = 3 dollars per notebook Find the unit price of Pack B using the same units. $16 ÷ 4 = $4 per notebook Compare the costs of one notebook. $3 < $4 → Pack A costs less per notebook",
           "std": "6.RP.A.3b",
           "family": "price",
           "level": 2,
@@ -22734,6 +22750,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Unit price = total cost ÷ quantity",
             "Put cost over the number of notebooks. unit price = $9 ÷ 3 notebooks",
             "Divide to find the cost for one notebook. 9 ÷ 3 = 3 dollars per notebook",
             "Find the unit price of Pack B using the same units. $16 ÷ 4 = $4 per notebook",
@@ -22744,7 +22761,7 @@
         {
           "q": "Pack A has 3 notebooks for $12. Pack B has 4 notebooks for $20. Which is the better buy?",
           "a": "Pack A; $4 per notebook compared with $5",
-          "steps": "Put cost over the number of notebooks. unit price = $12 ÷ 3 notebooks Divide to find the cost for one notebook. 12 ÷ 3 = 4 dollars per notebook Find the unit price of Pack B using the same units. $20 ÷ 4 = $5 per notebook Compare the costs of one notebook. $4 < $5 → Pack A costs less per notebook",
+          "steps": "State the formula. Unit price = total cost ÷ quantity Put cost over the number of notebooks. unit price = $12 ÷ 3 notebooks Divide to find the cost for one notebook. 12 ÷ 3 = 4 dollars per notebook Find the unit price of Pack B using the same units. $20 ÷ 4 = $5 per notebook Compare the costs of one notebook. $4 < $5 → Pack A costs less per notebook",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3b",
           "family": "price",
@@ -22754,6 +22771,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Unit price = total cost ÷ quantity",
             "Put cost over the number of notebooks. unit price = $12 ÷ 3 notebooks",
             "Divide to find the cost for one notebook. 12 ÷ 3 = 4 dollars per notebook",
             "Find the unit price of Pack B using the same units. $20 ÷ 4 = $5 per notebook",
@@ -22975,7 +22993,7 @@
         {
           "q": "Pack A has 3 notebooks for $15. Find the price per notebook.",
           "a": "$5 per notebook",
-          "steps": "Put cost over the number of notebooks. unit price = $15 ÷ 3 notebooks Divide to find the cost for one notebook. 15 ÷ 3 = 5 dollars per notebook",
+          "steps": "State the formula. Unit price = total cost ÷ quantity Put cost over the number of notebooks. unit price = $15 ÷ 3 notebooks Divide to find the cost for one notebook. 15 ÷ 3 = 5 dollars per notebook",
           "std": "6.RP.A.2, 6.RP.A.3b",
           "family": "rate",
           "level": 2,
@@ -22986,6 +23004,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Unit price = total cost ÷ quantity",
             "Put cost over the number of notebooks. unit price = $15 ÷ 3 notebooks",
             "Divide to find the cost for one notebook. 15 ÷ 3 = 5 dollars per notebook"
           ],
@@ -22994,7 +23013,7 @@
         {
           "q": "A cyclist travels 63 km in 3 hours at a constant speed. How far will the cyclist travel in 5 hours?",
           "a": "105 km",
-          "steps": "Find the distance traveled in one hour. speed = 63 ÷ 3 = 21 km/h Multiply the unit rate by the new time. distance = 21 × 5 = 105 km Check the units and proportional relationship. 21 km/hour × 5 hours = 105 km",
+          "steps": "State the formula. Speed = distance ÷ time; distance = speed × time Find the distance traveled in one hour. speed = 63 ÷ 3 = 21 km/h Multiply the unit rate by the new time. distance = 21 × 5 = 105 km Check the units and proportional relationship. 21 km/hour × 5 hours = 105 km",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3b",
@@ -23005,6 +23024,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Speed = distance ÷ time; distance = speed × time",
             "Find the distance traveled in one hour. speed = 63 ÷ 3 = 21 km/h",
             "Multiply the unit rate by the new time. distance = 21 × 5 = 105 km",
             "Check the units and proportional relationship. 21 km/hour × 5 hours = 105 km"
@@ -23248,7 +23268,7 @@
         {
           "q": "A cyclist travels 36 km in 3 hours at a constant speed. How far will the cyclist travel in 5 hours?",
           "a": "60 km",
-          "steps": "Find the distance traveled in one hour. speed = 36 ÷ 3 = 12 km/h Multiply the unit rate by the new time. distance = 12 × 5 = 60 km Check the units and proportional relationship. 12 km/hour × 5 hours = 60 km",
+          "steps": "State the formula. Speed = distance ÷ time; distance = speed × time Find the distance traveled in one hour. speed = 36 ÷ 3 = 12 km/h Multiply the unit rate by the new time. distance = 12 × 5 = 60 km Check the units and proportional relationship. 12 km/hour × 5 hours = 60 km",
           "std": "6.RP.A.3b",
           "family": "speed",
           "level": 2,
@@ -23258,6 +23278,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Speed = distance ÷ time; distance = speed × time",
             "Find the distance traveled in one hour. speed = 36 ÷ 3 = 12 km/h",
             "Multiply the unit rate by the new time. distance = 12 × 5 = 60 km",
             "Check the units and proportional relationship. 12 km/hour × 5 hours = 60 km"
@@ -23267,7 +23288,7 @@
         {
           "q": "A cyclist travels 45 km in 3 hours at a constant speed. How far will the cyclist travel in 5 hours?",
           "a": "75 km",
-          "steps": "Find the distance traveled in one hour. speed = 45 ÷ 3 = 15 km/h Multiply the unit rate by the new time. distance = 15 × 5 = 75 km Check the units and proportional relationship. 15 km/hour × 5 hours = 75 km",
+          "steps": "State the formula. Speed = distance ÷ time; distance = speed × time Find the distance traveled in one hour. speed = 45 ÷ 3 = 15 km/h Multiply the unit rate by the new time. distance = 15 × 5 = 75 km Check the units and proportional relationship. 15 km/hour × 5 hours = 75 km",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3b",
@@ -23278,6 +23299,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Speed = distance ÷ time; distance = speed × time",
             "Find the distance traveled in one hour. speed = 45 ÷ 3 = 15 km/h",
             "Multiply the unit rate by the new time. distance = 15 × 5 = 75 km",
             "Check the units and proportional relationship. 15 km/hour × 5 hours = 75 km"
@@ -24869,7 +24891,7 @@
         {
           "q": "Write 40% as a simplified fraction and a decimal.",
           "a": "2/5; 0.4",
-          "steps": "Percent means out of 100. Write the fraction. 40% = 40/100 Divide numerator and denominator by their greatest common factor. 40/100 = 2/5 Divide the percent number by 100 for the decimal. 40 ÷ 100 = 0.4",
+          "steps": "State the formula. Part/Whole = %/100 Percent means out of 100. Write the fraction. 40% = 40/100 Divide numerator and denominator by their greatest common factor. 40/100 = 2/5 Divide the percent number by 100 for the decimal. 40 ÷ 100 = 0.4",
           "std": "6.RP.A.3c",
           "family": "pconvert",
           "level": 2,
@@ -24879,6 +24901,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Percent means out of 100. Write the fraction. 40% = 40/100",
             "Divide numerator and denominator by their greatest common factor. 40/100 = 2/5",
             "Divide the percent number by 100 for the decimal. 40 ÷ 100 = 0.4"
@@ -24888,7 +24911,7 @@
         {
           "q": "Write 60% as a simplified fraction and a decimal.",
           "a": "3/5; 0.6",
-          "steps": "Percent means out of 100. Write the fraction. 60% = 60/100 Divide numerator and denominator by their greatest common factor. 60/100 = 3/5 Divide the percent number by 100 for the decimal. 60 ÷ 100 = 0.6",
+          "steps": "State the formula. Part/Whole = %/100 Percent means out of 100. Write the fraction. 60% = 60/100 Divide numerator and denominator by their greatest common factor. 60/100 = 3/5 Divide the percent number by 100 for the decimal. 60 ÷ 100 = 0.6",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3c",
@@ -24899,6 +24922,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Percent means out of 100. Write the fraction. 60% = 60/100",
             "Divide numerator and denominator by their greatest common factor. 60/100 = 3/5",
             "Divide the percent number by 100 for the decimal. 60 ÷ 100 = 0.6"
@@ -25138,7 +25162,7 @@
         {
           "q": "Write 20% as a simplified fraction and a decimal.",
           "a": "1/5; 0.2",
-          "steps": "Percent means out of 100. Write the fraction. 20% = 20/100 Divide numerator and denominator by their greatest common factor. 20/100 = 1/5 Divide the percent number by 100 for the decimal. 20 ÷ 100 = 0.2",
+          "steps": "State the formula. Part/Whole = %/100 Percent means out of 100. Write the fraction. 20% = 20/100 Divide numerator and denominator by their greatest common factor. 20/100 = 1/5 Divide the percent number by 100 for the decimal. 20 ÷ 100 = 0.2",
           "std": "6.RP.A.3c",
           "family": "pconvert",
           "level": 2,
@@ -25148,6 +25172,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Percent means out of 100. Write the fraction. 20% = 20/100",
             "Divide numerator and denominator by their greatest common factor. 20/100 = 1/5",
             "Divide the percent number by 100 for the decimal. 20 ÷ 100 = 0.2"
@@ -25157,7 +25182,7 @@
         {
           "q": "Write 25% as a simplified fraction and a decimal.",
           "a": "1/4; 0.25",
-          "steps": "Percent means out of 100. Write the fraction. 25% = 25/100 Divide numerator and denominator by their greatest common factor. 25/100 = 1/4 Divide the percent number by 100 for the decimal. 25 ÷ 100 = 0.25",
+          "steps": "State the formula. Part/Whole = %/100 Percent means out of 100. Write the fraction. 25% = 25/100 Divide numerator and denominator by their greatest common factor. 25/100 = 1/4 Divide the percent number by 100 for the decimal. 25 ÷ 100 = 0.25",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3c",
@@ -25168,6 +25193,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Percent means out of 100. Write the fraction. 25% = 25/100",
             "Divide numerator and denominator by their greatest common factor. 25/100 = 1/4",
             "Divide the percent number by 100 for the decimal. 25 ÷ 100 = 0.25"
@@ -25407,7 +25433,7 @@
         {
           "q": "Write 140% as a simplified fraction and a decimal.",
           "a": "7/5; 1.4",
-          "steps": "Percent means out of 100. Write the fraction. 140% = 140/100 Divide numerator and denominator by their greatest common factor. 140/100 = 7/5 Divide the percent number by 100 for the decimal. 140 ÷ 100 = 1.4 Compare with one whole. 140% > 100%, so 1.4 > 1",
+          "steps": "State the formula. Part/Whole = %/100 Percent means out of 100. Write the fraction. 140% = 140/100 Divide numerator and denominator by their greatest common factor. 140/100 = 7/5 Divide the percent number by 100 for the decimal. 140 ÷ 100 = 1.4 Compare with one whole. 140% > 100%, so 1.4 > 1",
           "std": "6.RP.A.3c",
           "family": "pover",
           "level": 2,
@@ -25417,6 +25443,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Percent means out of 100. Write the fraction. 140% = 140/100",
             "Divide numerator and denominator by their greatest common factor. 140/100 = 7/5",
             "Divide the percent number by 100 for the decimal. 140 ÷ 100 = 1.4",
@@ -25427,7 +25454,7 @@
         {
           "q": "Write 160% as a simplified fraction and a decimal.",
           "a": "8/5; 1.6",
-          "steps": "Percent means out of 100. Write the fraction. 160% = 160/100 Divide numerator and denominator by their greatest common factor. 160/100 = 8/5 Divide the percent number by 100 for the decimal. 160 ÷ 100 = 1.6 Compare with one whole. 160% > 100%, so 1.6 > 1",
+          "steps": "State the formula. Part/Whole = %/100 Percent means out of 100. Write the fraction. 160% = 160/100 Divide numerator and denominator by their greatest common factor. 160/100 = 8/5 Divide the percent number by 100 for the decimal. 160 ÷ 100 = 1.6 Compare with one whole. 160% > 100%, so 1.6 > 1",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3c",
@@ -25438,6 +25465,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Percent means out of 100. Write the fraction. 160% = 160/100",
             "Divide numerator and denominator by their greatest common factor. 160/100 = 8/5",
             "Divide the percent number by 100 for the decimal. 160 ÷ 100 = 1.6",
@@ -25678,7 +25706,7 @@
         {
           "q": "Find 20% of 80.",
           "a": "16",
-          "steps": "Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
           "std": "6.RP.A.3c",
           "family": "ppart",
           "level": 2,
@@ -25688,6 +25716,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 20%; whole = 80",
             "Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2",
             "Multiply the rate by the whole. part = 0.2 × 80 = 16",
@@ -25698,7 +25727,7 @@
         {
           "q": "Find 25% of 100.",
           "a": "25",
-          "steps": "Identify the rate and reference whole. rate = 25%; whole = 100 Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25 Multiply the rate by the whole. part = 0.25 × 100 = 25 Check by comparing part to whole. 25/100 = 25/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 25%; whole = 100 Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25 Multiply the rate by the whole. part = 0.25 × 100 = 25 Check by comparing part to whole. 25/100 = 25/100",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "ppart",
@@ -25708,6 +25737,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 25%; whole = 100",
             "Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25",
             "Multiply the rate by the whole. part = 0.25 × 100 = 25",
@@ -25912,7 +25942,7 @@
         {
           "q": "Write 40% as a simplified fraction and a decimal.",
           "a": "2/5; 0.4",
-          "steps": "Percent means out of 100. Write the fraction. 40% = 40/100 Divide numerator and denominator by their greatest common factor. 40/100 = 2/5 Divide the percent number by 100 for the decimal. 40 ÷ 100 = 0.4",
+          "steps": "State the formula. Part/Whole = %/100 Percent means out of 100. Write the fraction. 40% = 40/100 Divide numerator and denominator by their greatest common factor. 40/100 = 2/5 Divide the percent number by 100 for the decimal. 40 ÷ 100 = 0.4",
           "std": "6.RP.A.3c",
           "family": "pconvert",
           "level": 2,
@@ -25922,6 +25952,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Percent means out of 100. Write the fraction. 40% = 40/100",
             "Divide numerator and denominator by their greatest common factor. 40/100 = 2/5",
             "Divide the percent number by 100 for the decimal. 40 ÷ 100 = 0.4"
@@ -25931,7 +25962,7 @@
         {
           "q": "Find 60% of 140.",
           "a": "84",
-          "steps": "Identify the rate and reference whole. rate = 60%; whole = 140 Rename the percent as a fraction or decimal. 60% = 60/100 = 0.6 Multiply the rate by the whole. part = 0.6 × 140 = 84 Check by comparing part to whole. 84/140 = 60/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 60%; whole = 140 Rename the percent as a fraction or decimal. 60% = 60/100 = 0.6 Multiply the rate by the whole. part = 0.6 × 140 = 84 Check by comparing part to whole. 84/140 = 60/100",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "ppart",
@@ -25941,6 +25972,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 60%; whole = 140",
             "Rename the percent as a fraction or decimal. 60% = 60/100 = 0.6",
             "Multiply the rate by the whole. part = 0.6 × 140 = 84",
@@ -26163,7 +26195,7 @@
         {
           "q": "Find 20% of 80.",
           "a": "16",
-          "steps": "Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
           "std": "6.RP.A.3c",
           "family": "ppart",
           "level": 2,
@@ -26173,6 +26205,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 20%; whole = 80",
             "Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2",
             "Multiply the rate by the whole. part = 0.2 × 80 = 16",
@@ -26183,7 +26216,7 @@
         {
           "q": "Find 25% of 100.",
           "a": "25",
-          "steps": "Identify the rate and reference whole. rate = 25%; whole = 100 Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25 Multiply the rate by the whole. part = 0.25 × 100 = 25 Check by comparing part to whole. 25/100 = 25/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 25%; whole = 100 Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25 Multiply the rate by the whole. part = 0.25 × 100 = 25 Check by comparing part to whole. 25/100 = 25/100",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "ppart",
@@ -26193,6 +26226,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 25%; whole = 100",
             "Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25",
             "Multiply the rate by the whole. part = 0.25 × 100 = 25",
@@ -26396,7 +26430,7 @@
         {
           "q": "Find 40% of 120.",
           "a": "48",
-          "steps": "Identify the rate and reference whole. rate = 40%; whole = 120 Rename the percent as a fraction or decimal. 40% = 40/100 = 0.4 Multiply the rate by the whole. part = 0.4 × 120 = 48 Check by comparing part to whole. 48/120 = 40/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 40%; whole = 120 Rename the percent as a fraction or decimal. 40% = 40/100 = 0.4 Multiply the rate by the whole. part = 0.4 × 120 = 48 Check by comparing part to whole. 48/120 = 40/100",
           "std": "6.RP.A.3c",
           "family": "ppart",
           "level": 2,
@@ -26406,6 +26440,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 40%; whole = 120",
             "Rename the percent as a fraction or decimal. 40% = 40/100 = 0.4",
             "Multiply the rate by the whole. part = 0.4 × 120 = 48",
@@ -26416,7 +26451,7 @@
         {
           "q": "Find 60% of 140.",
           "a": "84",
-          "steps": "Identify the rate and reference whole. rate = 60%; whole = 140 Rename the percent as a fraction or decimal. 60% = 60/100 = 0.6 Multiply the rate by the whole. part = 0.6 × 140 = 84 Check by comparing part to whole. 84/140 = 60/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 60%; whole = 140 Rename the percent as a fraction or decimal. 60% = 60/100 = 0.6 Multiply the rate by the whole. part = 0.6 × 140 = 84 Check by comparing part to whole. 84/140 = 60/100",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "ppart",
@@ -26426,6 +26461,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 60%; whole = 140",
             "Rename the percent as a fraction or decimal. 60% = 60/100 = 0.6",
             "Multiply the rate by the whole. part = 0.6 × 140 = 84",
@@ -26629,7 +26665,7 @@
         {
           "q": "16 is 20% of what number?",
           "a": "80",
-          "steps": "Let w represent the unknown whole. Put the part over the whole. 16/w = 20/100 Cross-multiply to remove the fraction bars. 20 × w = 16 × 100 Simplify the known product. 20w = 1600 Divide both sides by the percent number. w = 1600 ÷ 20 = 80 Find the given percent of this whole to check. 0.2 × 80 = 16",
+          "steps": "State the formula. Part/Whole = %/100 Let w represent the unknown whole. Put the part over the whole. 16/w = 20/100 Cross-multiply to remove the fraction bars. 20 × w = 16 × 100 Simplify the known product. 20w = 1600 Divide both sides by the percent number. w = 1600 ÷ 20 = 80 Find the given percent of this whole to check. 0.2 × 80 = 16",
           "std": "6.RP.A.3c",
           "family": "pwhole",
           "level": 2,
@@ -26639,6 +26675,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Let w represent the unknown whole. Put the part over the whole. 16/w = 20/100",
             "Cross-multiply to remove the fraction bars. 20 × w = 16 × 100",
             "Simplify the known product. 20w = 1600",
@@ -26650,7 +26687,7 @@
         {
           "q": "25 is 25% of what number?",
           "a": "100",
-          "steps": "Let w represent the unknown whole. Put the part over the whole. 25/w = 25/100 Cross-multiply to remove the fraction bars. 25 × w = 25 × 100 Simplify the known product. 25w = 2500 Divide both sides by the percent number. w = 2500 ÷ 25 = 100 Find the given percent of this whole to check. 0.25 × 100 = 25",
+          "steps": "State the formula. Part/Whole = %/100 Let w represent the unknown whole. Put the part over the whole. 25/w = 25/100 Cross-multiply to remove the fraction bars. 25 × w = 25 × 100 Simplify the known product. 25w = 2500 Divide both sides by the percent number. w = 2500 ÷ 25 = 100 Find the given percent of this whole to check. 0.25 × 100 = 25",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3c",
@@ -26661,6 +26698,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Let w represent the unknown whole. Put the part over the whole. 25/w = 25/100",
             "Cross-multiply to remove the fraction bars. 25 × w = 25 × 100",
             "Simplify the known product. 25w = 2500",
@@ -26906,7 +26944,7 @@
         {
           "q": "48 is 40% of what number?",
           "a": "120",
-          "steps": "Let w represent the unknown whole. Put the part over the whole. 48/w = 40/100 Cross-multiply to remove the fraction bars. 40 × w = 48 × 100 Simplify the known product. 40w = 4800 Divide both sides by the percent number. w = 4800 ÷ 40 = 120 Find the given percent of this whole to check. 0.4 × 120 = 48",
+          "steps": "State the formula. Part/Whole = %/100 Let w represent the unknown whole. Put the part over the whole. 48/w = 40/100 Cross-multiply to remove the fraction bars. 40 × w = 48 × 100 Simplify the known product. 40w = 4800 Divide both sides by the percent number. w = 4800 ÷ 40 = 120 Find the given percent of this whole to check. 0.4 × 120 = 48",
           "std": "6.RP.A.3c",
           "family": "pwhole",
           "level": 2,
@@ -26916,6 +26954,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Let w represent the unknown whole. Put the part over the whole. 48/w = 40/100",
             "Cross-multiply to remove the fraction bars. 40 × w = 48 × 100",
             "Simplify the known product. 40w = 4800",
@@ -26927,7 +26966,7 @@
         {
           "q": "84 is 60% of what number?",
           "a": "140",
-          "steps": "Let w represent the unknown whole. Put the part over the whole. 84/w = 60/100 Cross-multiply to remove the fraction bars. 60 × w = 84 × 100 Simplify the known product. 60w = 8400 Divide both sides by the percent number. w = 8400 ÷ 60 = 140 Find the given percent of this whole to check. 0.6 × 140 = 84",
+          "steps": "State the formula. Part/Whole = %/100 Let w represent the unknown whole. Put the part over the whole. 84/w = 60/100 Cross-multiply to remove the fraction bars. 60 × w = 84 × 100 Simplify the known product. 60w = 8400 Divide both sides by the percent number. w = 8400 ÷ 60 = 140 Find the given percent of this whole to check. 0.6 × 140 = 84",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3c",
@@ -26938,6 +26977,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Let w represent the unknown whole. Put the part over the whole. 84/w = 60/100",
             "Cross-multiply to remove the fraction bars. 60 × w = 84 × 100",
             "Simplify the known product. 60w = 8400",
@@ -27184,7 +27224,7 @@
         {
           "q": "16 is 20% of what number?",
           "a": "80",
-          "steps": "Let w represent the unknown whole. Put the part over the whole. 16/w = 20/100 Cross-multiply to remove the fraction bars. 20 × w = 16 × 100 Simplify the known product. 20w = 1600 Divide both sides by the percent number. w = 1600 ÷ 20 = 80 Find the given percent of this whole to check. 0.2 × 80 = 16",
+          "steps": "State the formula. Part/Whole = %/100 Let w represent the unknown whole. Put the part over the whole. 16/w = 20/100 Cross-multiply to remove the fraction bars. 20 × w = 16 × 100 Simplify the known product. 20w = 1600 Divide both sides by the percent number. w = 1600 ÷ 20 = 80 Find the given percent of this whole to check. 0.2 × 80 = 16",
           "std": "6.RP.A.3c",
           "family": "pwhole",
           "level": 2,
@@ -27194,6 +27234,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Let w represent the unknown whole. Put the part over the whole. 16/w = 20/100",
             "Cross-multiply to remove the fraction bars. 20 × w = 16 × 100",
             "Simplify the known product. 20w = 1600",
@@ -27205,7 +27246,7 @@
         {
           "q": "Find 25% of 100.",
           "a": "25",
-          "steps": "Identify the rate and reference whole. rate = 25%; whole = 100 Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25 Multiply the rate by the whole. part = 0.25 × 100 = 25 Check by comparing part to whole. 25/100 = 25/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 25%; whole = 100 Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25 Multiply the rate by the whole. part = 0.25 × 100 = 25 Check by comparing part to whole. 25/100 = 25/100",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "ppart",
@@ -27215,6 +27256,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 25%; whole = 100",
             "Rename the percent as a fraction or decimal. 25% = 25/100 = 0.25",
             "Multiply the rate by the whole. part = 0.25 × 100 = 25",
@@ -27439,7 +27481,7 @@
         {
           "q": "48 is what percent of 120?",
           "a": "40%",
-          "steps": "Identify the part and reference whole. part = 48; whole = 120 Divide part by whole. 48 ÷ 120 = 0.4 Multiply the decimal by 100 to express the rate per 100. 0.4 × 100 = 40 Attach the percent sign and check. 40% of 120 = 48",
+          "steps": "State the formula. Part/Whole = %/100 Substitute the part and whole. Use p for the unknown percent number. 48/120 = p/100 Divide part by whole. 48 ÷ 120 = 0.4 Multiply both sides by 100 to find the percent number. p = 0.4 × 100 = 40 Attach the percent sign and check. 40% of 120 = 48",
           "std": "6.RP.A.3c",
           "family": "prate",
           "level": 2,
@@ -27449,9 +27491,10 @@
           ],
           "original": true,
           "worked_steps": [
-            "Identify the part and reference whole. part = 48; whole = 120",
+            "State the formula. Part/Whole = %/100",
+            "Substitute the part and whole. Use p for the unknown percent number. 48/120 = p/100",
             "Divide part by whole. 48 ÷ 120 = 0.4",
-            "Multiply the decimal by 100 to express the rate per 100. 0.4 × 100 = 40",
+            "Multiply both sides by 100 to find the percent number. p = 0.4 × 100 = 40",
             "Attach the percent sign and check. 40% of 120 = 48"
           ],
           "options": []
@@ -27459,7 +27502,7 @@
         {
           "q": "84 is what percent of 140?",
           "a": "60%",
-          "steps": "Identify the part and reference whole. part = 84; whole = 140 Divide part by whole. 84 ÷ 140 = 0.6 Multiply the decimal by 100 to express the rate per 100. 0.6 × 100 = 60 Attach the percent sign and check. 60% of 140 = 84",
+          "steps": "State the formula. Part/Whole = %/100 Substitute the part and whole. Use p for the unknown percent number. 84/140 = p/100 Divide part by whole. 84 ÷ 140 = 0.6 Multiply both sides by 100 to find the percent number. p = 0.6 × 100 = 60 Attach the percent sign and check. 60% of 140 = 84",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "prate",
@@ -27469,9 +27512,10 @@
           ],
           "original": true,
           "worked_steps": [
-            "Identify the part and reference whole. part = 84; whole = 140",
+            "State the formula. Part/Whole = %/100",
+            "Substitute the part and whole. Use p for the unknown percent number. 84/140 = p/100",
             "Divide part by whole. 84 ÷ 140 = 0.6",
-            "Multiply the decimal by 100 to express the rate per 100. 0.6 × 100 = 60",
+            "Multiply both sides by 100 to find the percent number. p = 0.6 × 100 = 60",
             "Attach the percent sign and check. 60% of 140 = 84"
           ],
           "options": []
@@ -27670,7 +27714,7 @@
         {
           "q": "Find 20% of 80.",
           "a": "16",
-          "steps": "Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
           "std": "6.RP.A.3c",
           "family": "ppart",
           "level": 2,
@@ -27680,6 +27724,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 20%; whole = 80",
             "Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2",
             "Multiply the rate by the whole. part = 0.2 × 80 = 16",
@@ -27690,7 +27735,7 @@
         {
           "q": "25 is what percent of 100?",
           "a": "25%",
-          "steps": "Identify the part and reference whole. part = 25; whole = 100 Divide part by whole. 25 ÷ 100 = 0.25 Multiply the decimal by 100 to express the rate per 100. 0.25 × 100 = 25 Attach the percent sign and check. 25% of 100 = 25",
+          "steps": "State the formula. Part/Whole = %/100 Substitute the part and whole. Use p for the unknown percent number. 25/100 = p/100 Divide part by whole. 25 ÷ 100 = 0.25 Multiply both sides by 100 to find the percent number. p = 0.25 × 100 = 25 Attach the percent sign and check. 25% of 100 = 25",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "prate",
@@ -27700,9 +27745,10 @@
           ],
           "original": true,
           "worked_steps": [
-            "Identify the part and reference whole. part = 25; whole = 100",
+            "State the formula. Part/Whole = %/100",
+            "Substitute the part and whole. Use p for the unknown percent number. 25/100 = p/100",
             "Divide part by whole. 25 ÷ 100 = 0.25",
-            "Multiply the decimal by 100 to express the rate per 100. 0.25 × 100 = 25",
+            "Multiply both sides by 100 to find the percent number. p = 0.25 × 100 = 25",
             "Attach the percent sign and check. 25% of 100 = 25"
           ],
           "options": []
@@ -27921,7 +27967,7 @@
         {
           "q": "48 is what percent of 120?",
           "a": "40%",
-          "steps": "Identify the part and reference whole. part = 48; whole = 120 Divide part by whole. 48 ÷ 120 = 0.4 Multiply the decimal by 100 to express the rate per 100. 0.4 × 100 = 40 Attach the percent sign and check. 40% of 120 = 48",
+          "steps": "State the formula. Part/Whole = %/100 Substitute the part and whole. Use p for the unknown percent number. 48/120 = p/100 Divide part by whole. 48 ÷ 120 = 0.4 Multiply both sides by 100 to find the percent number. p = 0.4 × 100 = 40 Attach the percent sign and check. 40% of 120 = 48",
           "std": "6.RP.A.3c",
           "family": "prate",
           "level": 2,
@@ -27931,9 +27977,10 @@
           ],
           "original": true,
           "worked_steps": [
-            "Identify the part and reference whole. part = 48; whole = 120",
+            "State the formula. Part/Whole = %/100",
+            "Substitute the part and whole. Use p for the unknown percent number. 48/120 = p/100",
             "Divide part by whole. 48 ÷ 120 = 0.4",
-            "Multiply the decimal by 100 to express the rate per 100. 0.4 × 100 = 40",
+            "Multiply both sides by 100 to find the percent number. p = 0.4 × 100 = 40",
             "Attach the percent sign and check. 40% of 120 = 48"
           ],
           "options": []
@@ -27941,7 +27988,7 @@
         {
           "q": "84 is 60% of what number?",
           "a": "140",
-          "steps": "Let w represent the unknown whole. Put the part over the whole. 84/w = 60/100 Cross-multiply to remove the fraction bars. 60 × w = 84 × 100 Simplify the known product. 60w = 8400 Divide both sides by the percent number. w = 8400 ÷ 60 = 140 Find the given percent of this whole to check. 0.6 × 140 = 84",
+          "steps": "State the formula. Part/Whole = %/100 Let w represent the unknown whole. Put the part over the whole. 84/w = 60/100 Cross-multiply to remove the fraction bars. 60 × w = 84 × 100 Simplify the known product. 60w = 8400 Divide both sides by the percent number. w = 8400 ÷ 60 = 140 Find the given percent of this whole to check. 0.6 × 140 = 84",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.RP.A.3c",
@@ -27952,6 +27999,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Let w represent the unknown whole. Put the part over the whole. 84/w = 60/100",
             "Cross-multiply to remove the fraction bars. 60 × w = 84 × 100",
             "Simplify the known product. 60w = 8400",
@@ -28174,7 +28222,7 @@
         {
           "q": "Find 20% of 80.",
           "a": "16",
-          "steps": "Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
+          "steps": "State the formula. Part/Whole = %/100 Identify the rate and reference whole. rate = 20%; whole = 80 Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2 Multiply the rate by the whole. part = 0.2 × 80 = 16 Check by comparing part to whole. 16/80 = 20/100",
           "std": "6.RP.A.3c",
           "family": "ppart",
           "level": 2,
@@ -28184,6 +28232,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Part/Whole = %/100",
             "Identify the rate and reference whole. rate = 20%; whole = 80",
             "Rename the percent as a fraction or decimal. 20% = 20/100 = 0.2",
             "Multiply the rate by the whole. part = 0.2 × 80 = 16",
@@ -28194,7 +28243,7 @@
         {
           "q": "25 is what percent of 100?",
           "a": "25%",
-          "steps": "Identify the part and reference whole. part = 25; whole = 100 Divide part by whole. 25 ÷ 100 = 0.25 Multiply the decimal by 100 to express the rate per 100. 0.25 × 100 = 25 Attach the percent sign and check. 25% of 100 = 25",
+          "steps": "State the formula. Part/Whole = %/100 Substitute the part and whole. Use p for the unknown percent number. 25/100 = p/100 Divide part by whole. 25 ÷ 100 = 0.25 Multiply both sides by 100 to find the percent number. p = 0.25 × 100 = 25 Attach the percent sign and check. 25% of 100 = 25",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "prate",
@@ -28204,9 +28253,10 @@
           ],
           "original": true,
           "worked_steps": [
-            "Identify the part and reference whole. part = 25; whole = 100",
+            "State the formula. Part/Whole = %/100",
+            "Substitute the part and whole. Use p for the unknown percent number. 25/100 = p/100",
             "Divide part by whole. 25 ÷ 100 = 0.25",
-            "Multiply the decimal by 100 to express the rate per 100. 0.25 × 100 = 25",
+            "Multiply both sides by 100 to find the percent number. p = 0.25 × 100 = 25",
             "Attach the percent sign and check. 25% of 100 = 25"
           ],
           "options": []
@@ -28921,7 +28971,7 @@
         {
           "q": "A triangle has base 6 cm and perpendicular height 4 cm. Find its area.",
           "a": "12 cm²",
-          "steps": "Use the height that meets the base at a right angle. b = 6 cm; h = 4 cm Multiply base by perpendicular height. 6 × 4 = 24 A triangle is half of a matching parallelogram. Divide by two. A = 24 ÷ 2 = 12 cm²",
+          "steps": "State the formula. Area = (base × perpendicular height) ÷ 2 Use the height that meets the base at a right angle. b = 6 cm; h = 4 cm Multiply base by perpendicular height. 6 × 4 = 24 A triangle is half of a matching parallelogram. Divide by two. A = 24 ÷ 2 = 12 cm²",
           "std": "6.G.A.1",
           "family": "triangle",
           "level": 2,
@@ -28931,6 +28981,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = (base × perpendicular height) ÷ 2",
             "Use the height that meets the base at a right angle. b = 6 cm; h = 4 cm",
             "Multiply base by perpendicular height. 6 × 4 = 24",
             "A triangle is half of a matching parallelogram. Divide by two. A = 24 ÷ 2 = 12 cm²"
@@ -28940,7 +28991,7 @@
         {
           "q": "A triangle has base 7 cm and perpendicular height 5 cm. Find its area.",
           "a": "35/2 cm²",
-          "steps": "Use the height that meets the base at a right angle. b = 7 cm; h = 5 cm Multiply base by perpendicular height. 7 × 5 = 35 A triangle is half of a matching parallelogram. Divide by two. A = 35 ÷ 2 = 35/2 cm²",
+          "steps": "State the formula. Area = (base × perpendicular height) ÷ 2 Use the height that meets the base at a right angle. b = 7 cm; h = 5 cm Multiply base by perpendicular height. 7 × 5 = 35 A triangle is half of a matching parallelogram. Divide by two. A = 35 ÷ 2 = 35/2 cm²",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.G.A.1",
@@ -28951,6 +29002,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = (base × perpendicular height) ÷ 2",
             "Use the height that meets the base at a right angle. b = 7 cm; h = 5 cm",
             "Multiply base by perpendicular height. 7 × 5 = 35",
             "A triangle is half of a matching parallelogram. Divide by two. A = 35 ÷ 2 = 35/2 cm²"
@@ -29210,7 +29262,7 @@
         {
           "q": "A parallelogram has base 8 cm and perpendicular height 6 cm. Find its area.",
           "a": "48 cm²",
-          "steps": "Use the height that meets the base at a right angle. b = 8 cm; h = 6 cm Multiply base by perpendicular height. 8 × 6 = 48 A corner can be moved to form a rectangle of the same area. A = b × h = 48 cm²",
+          "steps": "State the formula. Area = base × perpendicular height Use the height that meets the base at a right angle. b = 8 cm; h = 6 cm Multiply base by perpendicular height. 8 × 6 = 48 A corner can be moved to form a rectangle of the same area. A = b × h = 48 cm²",
           "std": "6.G.A.1",
           "family": "parallel",
           "level": 2,
@@ -29220,6 +29272,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = base × perpendicular height",
             "Use the height that meets the base at a right angle. b = 8 cm; h = 6 cm",
             "Multiply base by perpendicular height. 8 × 6 = 48",
             "A corner can be moved to form a rectangle of the same area. A = b × h = 48 cm²"
@@ -29229,7 +29282,7 @@
         {
           "q": "A trapezoid has parallel bases 9 cm and 13 cm and perpendicular height 7 cm. Find its area.",
           "a": "77 cm²",
-          "steps": "Identify the two parallel bases and the perpendicular height. b1 = 9; b2 = 13; h = 7 Add the lengths of the parallel bases. 9 + 13 = 22 Multiply by the height, then divide by two. A = (22 × 7) ÷ 2 = 77 cm²",
+          "steps": "State the formula. Area = (first base + second base) × height ÷ 2 Identify the two parallel bases and the perpendicular height. b1 = 9; b2 = 13; h = 7 Add the lengths of the parallel bases. 9 + 13 = 22 Multiply by the height, then divide by two. A = (22 × 7) ÷ 2 = 77 cm²",
           "response_type": "Worked numerical example",
           "std": "6.G.A.1",
           "family": "parallel",
@@ -29239,6 +29292,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = (first base + second base) × height ÷ 2",
             "Identify the two parallel bases and the perpendicular height. b1 = 9; b2 = 13; h = 7",
             "Add the lengths of the parallel bases. 9 + 13 = 22",
             "Multiply by the height, then divide by two. A = (22 × 7) ÷ 2 = 77 cm²"
@@ -29460,7 +29514,7 @@
         {
           "q": "A 9 m by 7 m rectangular garden has a 3 m by 2 m rectangular corner removed. Find the remaining area.",
           "a": "57 m²",
-          "steps": "Find the area of the complete outside rectangle. 9 × 7 = 63 m² Find the area of the missing corner. 3 × 2 = 6 m² Subtract the missing region from the complete rectangle. A = 63 − 6 = 57 m²",
+          "steps": "State the formula. Remaining area = whole area − cutout area; rectangle area = length × width Find the area of the complete outside rectangle. 9 × 7 = 63 m² Find the area of the missing corner. 3 × 2 = 6 m² Subtract the missing region from the complete rectangle. A = 63 − 6 = 57 m²",
           "std": "6.G.A.1",
           "family": "composite",
           "level": 2,
@@ -29470,6 +29524,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Remaining area = whole area − cutout area; rectangle area = length × width",
             "Find the area of the complete outside rectangle. 9 × 7 = 63 m²",
             "Find the area of the missing corner. 3 × 2 = 6 m²",
             "Subtract the missing region from the complete rectangle. A = 63 − 6 = 57 m²"
@@ -29479,7 +29534,7 @@
         {
           "q": "A 10 m by 8 m rectangular garden has a 3 m by 3 m rectangular corner removed. Find the remaining area.",
           "a": "71 m²",
-          "steps": "Find the area of the complete outside rectangle. 10 × 8 = 80 m² Find the area of the missing corner. 3 × 3 = 9 m² Subtract the missing region from the complete rectangle. A = 80 − 9 = 71 m²",
+          "steps": "State the formula. Remaining area = whole area − cutout area; rectangle area = length × width Find the area of the complete outside rectangle. 10 × 8 = 80 m² Find the area of the missing corner. 3 × 3 = 9 m² Subtract the missing region from the complete rectangle. A = 80 − 9 = 71 m²",
           "response_type": "Worked numerical example",
           "std": "6.G.A.1",
           "family": "composite",
@@ -29489,6 +29544,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Remaining area = whole area − cutout area; rectangle area = length × width",
             "Find the area of the complete outside rectangle. 10 × 8 = 80 m²",
             "Find the area of the missing corner. 3 × 3 = 9 m²",
             "Subtract the missing region from the complete rectangle. A = 80 − 9 = 71 m²"
@@ -29707,7 +29763,7 @@
         {
           "q": "Find the area of the rectangle with vertices (-4, -2), (5, -2), (5, 4), and (-4, 4).",
           "a": "54 square units",
-          "steps": "Connect the vertices in order to make the rectangle. (-4, -2) → (5, -2) → (5, 4) → (-4, 4) → (-4, -2) Subtract x-coordinates to find the width. 5 − (-4) = 9 units Subtract y-coordinates to find the height. 4 − (-2) = 6 units Multiply the side lengths. A = 9 × 6 = 54 square units",
+          "steps": "State the formula. Area = width × height Connect the vertices in order to make the rectangle. (-4, -2) → (5, -2) → (5, 4) → (-4, 4) → (-4, -2) Subtract x-coordinates to find the width. 5 − (-4) = 9 units Subtract y-coordinates to find the height. 4 − (-2) = 6 units Multiply the side lengths. A = 9 × 6 = 54 square units",
           "std": "6.G.A.3, 6.G.A.1",
           "family": "coordpoly",
           "level": 2,
@@ -29718,6 +29774,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = width × height",
             "Connect the vertices in order to make the rectangle. (-4, -2) → (5, -2) → (5, 4) → (-4, 4) → (-4, -2)",
             "Subtract x-coordinates to find the width. 5 − (-4) = 9 units",
             "Subtract y-coordinates to find the height. 4 − (-2) = 6 units",
@@ -29728,7 +29785,7 @@
         {
           "q": "Find the area of the rectangle with vertices (-5, -2), (6, -2), (6, 5), and (-5, 5).",
           "a": "77 square units",
-          "steps": "Connect the vertices in order to make the rectangle. (-5, -2) → (6, -2) → (6, 5) → (-5, 5) → (-5, -2) Subtract x-coordinates to find the width. 6 − (-5) = 11 units Subtract y-coordinates to find the height. 5 − (-2) = 7 units Multiply the side lengths. A = 11 × 7 = 77 square units",
+          "steps": "State the formula. Area = width × height Connect the vertices in order to make the rectangle. (-5, -2) → (6, -2) → (6, 5) → (-5, 5) → (-5, -2) Subtract x-coordinates to find the width. 6 − (-5) = 11 units Subtract y-coordinates to find the height. 5 − (-2) = 7 units Multiply the side lengths. A = 11 × 7 = 77 square units",
           "response_type": "Worked numerical example",
           "diagram": "coordinate",
           "std": "6.G.A.3, 6.G.A.1",
@@ -29739,6 +29796,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = width × height",
             "Connect the vertices in order to make the rectangle. (-5, -2) → (6, -2) → (6, 5) → (-5, 5) → (-5, -2)",
             "Subtract x-coordinates to find the width. 6 − (-5) = 11 units",
             "Subtract y-coordinates to find the height. 5 − (-2) = 7 units",
@@ -29953,7 +30011,7 @@
         {
           "q": "Find the area of the rectangle with vertices (-2, -2), (3, -2), (3, 2), and (-2, 2).",
           "a": "20 square units",
-          "steps": "Connect the vertices in order to make the rectangle. (-2, -2) → (3, -2) → (3, 2) → (-2, 2) → (-2, -2) Subtract x-coordinates to find the width. 3 − (-2) = 5 units Subtract y-coordinates to find the height. 2 − (-2) = 4 units Multiply the side lengths. A = 5 × 4 = 20 square units",
+          "steps": "State the formula. Area = width × height Connect the vertices in order to make the rectangle. (-2, -2) → (3, -2) → (3, 2) → (-2, 2) → (-2, -2) Subtract x-coordinates to find the width. 3 − (-2) = 5 units Subtract y-coordinates to find the height. 2 − (-2) = 4 units Multiply the side lengths. A = 5 × 4 = 20 square units",
           "std": "6.G.A.3, 6.G.A.1",
           "family": "coordpoly",
           "level": 2,
@@ -29964,6 +30022,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = width × height",
             "Connect the vertices in order to make the rectangle. (-2, -2) → (3, -2) → (3, 2) → (-2, 2) → (-2, -2)",
             "Subtract x-coordinates to find the width. 3 − (-2) = 5 units",
             "Subtract y-coordinates to find the height. 2 − (-2) = 4 units",
@@ -29974,7 +30033,7 @@
         {
           "q": "A 10 m by 8 m rectangular garden has a 3 m by 3 m rectangular corner removed. Find the remaining area.",
           "a": "71 m²",
-          "steps": "Find the area of the complete outside rectangle. 10 × 8 = 80 m² Find the area of the missing corner. 3 × 3 = 9 m² Subtract the missing region from the complete rectangle. A = 80 − 9 = 71 m²",
+          "steps": "State the formula. Remaining area = whole area − cutout area; rectangle area = length × width Find the area of the complete outside rectangle. 10 × 8 = 80 m² Find the area of the missing corner. 3 × 3 = 9 m² Subtract the missing region from the complete rectangle. A = 80 − 9 = 71 m²",
           "response_type": "Worked numerical example",
           "std": "6.G.A.1",
           "family": "composite",
@@ -29984,6 +30043,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Remaining area = whole area − cutout area; rectangle area = length × width",
             "Find the area of the complete outside rectangle. 10 × 8 = 80 m²",
             "Find the area of the missing corner. 3 × 3 = 9 m²",
             "Subtract the missing region from the complete rectangle. A = 80 − 9 = 71 m²"
@@ -30199,7 +30259,7 @@
         {
           "q": "A closed rectangular box is 8 cm long, 5 cm wide, and 6 cm tall. Draw its net and find its surface area.",
           "a": "236 cm²",
-          "steps": "The top and bottom are two length-by-width rectangles. 2 × (8 × 5) = 80 cm² The front and back form a matching pair. 2 × (8 × 6) = 96 cm² The left and right sides form a matching pair. 2 × (5 × 6) = 60 cm² Add the areas of all faces that are present. SA = 80 + 96 + 60 = 236 cm²",
+          "steps": "State the formula. Surface area = sum of the areas of the faces The top and bottom are two length-by-width rectangles. 2 × (8 × 5) = 80 cm² The front and back form a matching pair. 2 × (8 × 6) = 96 cm² The left and right sides form a matching pair. 2 × (5 × 6) = 60 cm² Add the areas of all faces that are present. SA = 80 + 96 + 60 = 236 cm²",
           "std": "6.G.A.4",
           "family": "net",
           "level": 2,
@@ -30209,6 +30269,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Surface area = sum of the areas of the faces",
             "The top and bottom are two length-by-width rectangles. 2 × (8 × 5) = 80 cm²",
             "The front and back form a matching pair. 2 × (8 × 6) = 96 cm²",
             "The left and right sides form a matching pair. 2 × (5 × 6) = 60 cm²",
@@ -30219,7 +30280,7 @@
         {
           "q": "A closed rectangular box is 9 cm long, 6 cm wide, and 7 cm tall. Draw its net and find its surface area.",
           "a": "318 cm²",
-          "steps": "The top and bottom are two length-by-width rectangles. 2 × (9 × 6) = 108 cm² The front and back form a matching pair. 2 × (9 × 7) = 126 cm² The left and right sides form a matching pair. 2 × (6 × 7) = 84 cm² Add the areas of all faces that are present. SA = 108 + 126 + 84 = 318 cm²",
+          "steps": "State the formula. Surface area = sum of the areas of the faces The top and bottom are two length-by-width rectangles. 2 × (9 × 6) = 108 cm² The front and back form a matching pair. 2 × (9 × 7) = 126 cm² The left and right sides form a matching pair. 2 × (6 × 7) = 84 cm² Add the areas of all faces that are present. SA = 108 + 126 + 84 = 318 cm²",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.G.A.4",
@@ -30230,6 +30291,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Surface area = sum of the areas of the faces",
             "The top and bottom are two length-by-width rectangles. 2 × (9 × 6) = 108 cm²",
             "The front and back form a matching pair. 2 × (9 × 7) = 126 cm²",
             "The left and right sides form a matching pair. 2 × (6 × 7) = 84 cm²",
@@ -30486,7 +30548,7 @@
         {
           "q": "A closed rectangular box is 6 cm long, 3 cm wide, and 4 cm tall. Draw its net and find its surface area.",
           "a": "108 cm²",
-          "steps": "The top and bottom are two length-by-width rectangles. 2 × (6 × 3) = 36 cm² The front and back form a matching pair. 2 × (6 × 4) = 48 cm² The left and right sides form a matching pair. 2 × (3 × 4) = 24 cm² Add the areas of all faces that are present. SA = 36 + 48 + 24 = 108 cm²",
+          "steps": "State the formula. Surface area = sum of the areas of the faces The top and bottom are two length-by-width rectangles. 2 × (6 × 3) = 36 cm² The front and back form a matching pair. 2 × (6 × 4) = 48 cm² The left and right sides form a matching pair. 2 × (3 × 4) = 24 cm² Add the areas of all faces that are present. SA = 36 + 48 + 24 = 108 cm²",
           "std": "6.G.A.4",
           "family": "surface",
           "level": 2,
@@ -30496,6 +30558,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Surface area = sum of the areas of the faces",
             "The top and bottom are two length-by-width rectangles. 2 × (6 × 3) = 36 cm²",
             "The front and back form a matching pair. 2 × (6 × 4) = 48 cm²",
             "The left and right sides form a matching pair. 2 × (3 × 4) = 24 cm²",
@@ -30506,7 +30569,7 @@
         {
           "q": "A box with no lid is 7 cm long, 4 cm wide, and 5 cm tall. Draw its net and find its surface area.",
           "a": "138 cm²",
-          "steps": "The base is one length-by-width rectangle. 1 × (7 × 4) = 28 cm² The front and back form a matching pair. 2 × (7 × 5) = 70 cm² The left and right sides form a matching pair. 2 × (4 × 5) = 40 cm² Add the areas of all faces that are present. SA = 28 + 70 + 40 = 138 cm²",
+          "steps": "State the formula. Surface area = sum of the areas of the faces The base is one length-by-width rectangle. 1 × (7 × 4) = 28 cm² The front and back form a matching pair. 2 × (7 × 5) = 70 cm² The left and right sides form a matching pair. 2 × (4 × 5) = 40 cm² Add the areas of all faces that are present. SA = 28 + 70 + 40 = 138 cm²",
           "response_type": "Worked numerical example",
           "std": "6.G.A.4",
           "family": "surface",
@@ -30516,6 +30579,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Surface area = sum of the areas of the faces",
             "The base is one length-by-width rectangle. 1 × (7 × 4) = 28 cm²",
             "The front and back form a matching pair. 2 × (7 × 5) = 70 cm²",
             "The left and right sides form a matching pair. 2 × (4 × 5) = 40 cm²",
@@ -30735,7 +30799,7 @@
         {
           "q": "A square pyramid has base edge 6 cm and perpendicular height 7 cm on each triangular face. Find its total surface area.",
           "a": "120 cm²",
-          "steps": "Find the area of the square base. 6 × 6 = 36 cm² Find the area of one triangular face. (6 × 7) ÷ 2 = 21 cm² There are four matching triangular faces. 4 × 21 = 84 cm² Add the base and all triangular faces. SA = 36 + 84 = 120 cm²",
+          "steps": "State the formula. Surface area = base area + 4 × triangular face area Find the area of the square base. 6 × 6 = 36 cm² Find the area of one triangular face. (6 × 7) ÷ 2 = 21 cm² There are four matching triangular faces. 4 × 21 = 84 cm² Add the base and all triangular faces. SA = 36 + 84 = 120 cm²",
           "std": "6.G.A.4",
           "family": "pyramid",
           "level": 2,
@@ -30745,6 +30809,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Surface area = base area + 4 × triangular face area",
             "Find the area of the square base. 6 × 6 = 36 cm²",
             "Find the area of one triangular face. (6 × 7) ÷ 2 = 21 cm²",
             "There are four matching triangular faces. 4 × 21 = 84 cm²",
@@ -30755,7 +30820,7 @@
         {
           "q": "A square pyramid has base edge 7 cm and perpendicular height 8 cm on each triangular face. Find its total surface area.",
           "a": "161 cm²",
-          "steps": "Find the area of the square base. 7 × 7 = 49 cm² Find the area of one triangular face. (7 × 8) ÷ 2 = 28 cm² There are four matching triangular faces. 4 × 28 = 112 cm² Add the base and all triangular faces. SA = 49 + 112 = 161 cm²",
+          "steps": "State the formula. Surface area = base area + 4 × triangular face area Find the area of the square base. 7 × 7 = 49 cm² Find the area of one triangular face. (7 × 8) ÷ 2 = 28 cm² There are four matching triangular faces. 4 × 28 = 112 cm² Add the base and all triangular faces. SA = 49 + 112 = 161 cm²",
           "response_type": "Worked numerical example",
           "std": "6.G.A.4",
           "family": "pyramid",
@@ -30765,6 +30830,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Surface area = base area + 4 × triangular face area",
             "Find the area of the square base. 7 × 7 = 49 cm²",
             "Find the area of one triangular face. (7 × 8) ÷ 2 = 28 cm²",
             "There are four matching triangular faces. 4 × 28 = 112 cm²",
@@ -30984,7 +31050,7 @@
         {
           "q": "A rectangular prism has length 6 cm, width 3 cm, and height 4 cm. Find its volume.",
           "a": "72 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 6 × 3 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 4 = 72 cm³ Check by multiplying all three edge lengths. V = l × w × h = 6 × 3 × 4 = 72 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 6 × 3 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 4 = 72 cm³ Check by multiplying all three edge lengths. V = l × w × h = 6 × 3 × 4 = 72 cm³",
           "std": "6.G.A.2",
           "family": "volume",
           "level": 2,
@@ -30994,6 +31060,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 6 × 3 = 18 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 18 × 4 = 72 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 6 × 3 × 4 = 72 cm³"
@@ -31003,7 +31070,7 @@
         {
           "q": "A rectangular prism has length 2 cm, width 4 cm, and height 5 cm. Find its volume.",
           "a": "40 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 2 × 4 = 8 cm² Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³ Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 2 × 4 = 8 cm² Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³ Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³",
           "response_type": "Worked numerical example",
           "std": "6.G.A.2",
           "family": "volume",
@@ -31013,6 +31080,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 2 × 4 = 8 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³"
@@ -31232,7 +31300,7 @@
         {
           "q": "A closed rectangular box is 8 cm long, 5 cm wide, and 6 cm tall. Draw its net and find its surface area.",
           "a": "236 cm²",
-          "steps": "The top and bottom are two length-by-width rectangles. 2 × (8 × 5) = 80 cm² The front and back form a matching pair. 2 × (8 × 6) = 96 cm² The left and right sides form a matching pair. 2 × (5 × 6) = 60 cm² Add the areas of all faces that are present. SA = 80 + 96 + 60 = 236 cm²",
+          "steps": "State the formula. Surface area = sum of the areas of the faces The top and bottom are two length-by-width rectangles. 2 × (8 × 5) = 80 cm² The front and back form a matching pair. 2 × (8 × 6) = 96 cm² The left and right sides form a matching pair. 2 × (5 × 6) = 60 cm² Add the areas of all faces that are present. SA = 80 + 96 + 60 = 236 cm²",
           "std": "6.G.A.4",
           "family": "surface",
           "level": 2,
@@ -31242,6 +31310,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Surface area = sum of the areas of the faces",
             "The top and bottom are two length-by-width rectangles. 2 × (8 × 5) = 80 cm²",
             "The front and back form a matching pair. 2 × (8 × 6) = 96 cm²",
             "The left and right sides form a matching pair. 2 × (5 × 6) = 60 cm²",
@@ -31252,7 +31321,7 @@
         {
           "q": "A rectangular prism has length 3 cm, width 6 cm, and height 7 cm. Find its volume.",
           "a": "126 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 3 × 6 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³ Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 3 × 6 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³ Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³",
           "response_type": "Worked numerical example",
           "std": "6.G.A.2",
           "family": "volume",
@@ -31262,6 +31331,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 3 × 6 = 18 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³"
@@ -31481,7 +31551,7 @@
         {
           "q": "A prism measures 3/2 × 1 × 2 units. How many cubes with edge 1/2 unit fill it?",
           "a": "24 cubes; prism volume 3 cubic units",
-          "steps": "Divide each prism edge by the cube edge. length: 3/2 ÷ 1/2 = 3; width: 1 ÷ 1/2 = 2; height: 2 ÷ 1/2 = 4 Multiply the counts along the three directions. 3 × 2 × 4 = 24 cubes Each small cube has a volume of one eighth of a cubic unit. 1/2 × 1/2 × 1/2 = 1/8 cubic unit Multiply cube count by cube volume to check the prism volume. 24 × 1/8 = 3 = 3/2 × 1 × 2",
+          "steps": "State the formula. Cube count = cubes along length × cubes along width × cubes along height Divide each prism edge by the cube edge. length: 3/2 ÷ 1/2 = 3; width: 1 ÷ 1/2 = 2; height: 2 ÷ 1/2 = 4 Multiply the counts along the three directions. 3 × 2 × 4 = 24 cubes Each small cube has a volume of one eighth of a cubic unit. 1/2 × 1/2 × 1/2 = 1/8 cubic unit Multiply cube count by cube volume to check the prism volume. 24 × 1/8 = 3 = 3/2 × 1 × 2",
           "std": "6.G.A.2",
           "family": "pack",
           "level": 2,
@@ -31491,6 +31561,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Cube count = cubes along length × cubes along width × cubes along height",
             "Divide each prism edge by the cube edge. length: 3/2 ÷ 1/2 = 3; width: 1 ÷ 1/2 = 2; height: 2 ÷ 1/2 = 4",
             "Multiply the counts along the three directions. 3 × 2 × 4 = 24 cubes",
             "Each small cube has a volume of one eighth of a cubic unit. 1/2 × 1/2 × 1/2 = 1/8 cubic unit",
@@ -31501,7 +31572,7 @@
         {
           "q": "A prism measures 3/2 × 3/2 × 2 units. How many cubes with edge 1/2 unit fill it?",
           "a": "36 cubes; prism volume 9/2 cubic units",
-          "steps": "Divide each prism edge by the cube edge. length: 3/2 ÷ 1/2 = 3; width: 3/2 ÷ 1/2 = 3; height: 2 ÷ 1/2 = 4 Multiply the counts along the three directions. 3 × 3 × 4 = 36 cubes Each small cube has a volume of one eighth of a cubic unit. 1/2 × 1/2 × 1/2 = 1/8 cubic unit Multiply cube count by cube volume to check the prism volume. 36 × 1/8 = 9/2 = 3/2 × 3/2 × 2",
+          "steps": "State the formula. Cube count = cubes along length × cubes along width × cubes along height Divide each prism edge by the cube edge. length: 3/2 ÷ 1/2 = 3; width: 3/2 ÷ 1/2 = 3; height: 2 ÷ 1/2 = 4 Multiply the counts along the three directions. 3 × 3 × 4 = 36 cubes Each small cube has a volume of one eighth of a cubic unit. 1/2 × 1/2 × 1/2 = 1/8 cubic unit Multiply cube count by cube volume to check the prism volume. 36 × 1/8 = 9/2 = 3/2 × 3/2 × 2",
           "response_type": "Worked numerical example",
           "std": "6.G.A.2",
           "family": "pack",
@@ -31511,6 +31582,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Cube count = cubes along length × cubes along width × cubes along height",
             "Divide each prism edge by the cube edge. length: 3/2 ÷ 1/2 = 3; width: 3/2 ÷ 1/2 = 3; height: 2 ÷ 1/2 = 4",
             "Multiply the counts along the three directions. 3 × 3 × 4 = 36 cubes",
             "Each small cube has a volume of one eighth of a cubic unit. 1/2 × 1/2 × 1/2 = 1/8 cubic unit",
@@ -31730,7 +31802,7 @@
         {
           "q": "A rectangular prism has length 8 cm, width 5 cm, and height 6 cm. Find its volume.",
           "a": "240 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 8 × 5 = 40 cm² Multiply the base area by the height to include every layer. V = B × h = 40 × 6 = 240 cm³ Check by multiplying all three edge lengths. V = l × w × h = 8 × 5 × 6 = 240 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 8 × 5 = 40 cm² Multiply the base area by the height to include every layer. V = B × h = 40 × 6 = 240 cm³ Check by multiplying all three edge lengths. V = l × w × h = 8 × 5 × 6 = 240 cm³",
           "std": "6.G.A.2",
           "family": "volume",
           "level": 2,
@@ -31740,6 +31812,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 8 × 5 = 40 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 40 × 6 = 240 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 8 × 5 × 6 = 240 cm³"
@@ -31749,7 +31822,7 @@
         {
           "q": "A rectangular prism has length 3 cm, width 6 cm, and height 7 cm. Find its volume.",
           "a": "126 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 3 × 6 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³ Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 3 × 6 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³ Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³",
           "response_type": "Worked numerical example",
           "std": "6.G.A.2",
           "family": "volume",
@@ -31759,6 +31832,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 3 × 6 = 18 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³"
@@ -31979,7 +32053,7 @@
         {
           "q": "A triangle has base 6 cm and perpendicular height 4 cm. Find its area.",
           "a": "12 cm²",
-          "steps": "Use the height that meets the base at a right angle. b = 6 cm; h = 4 cm Multiply base by perpendicular height. 6 × 4 = 24 A triangle is half of a matching parallelogram. Divide by two. A = 24 ÷ 2 = 12 cm²",
+          "steps": "State the formula. Area = (base × perpendicular height) ÷ 2 Use the height that meets the base at a right angle. b = 6 cm; h = 4 cm Multiply base by perpendicular height. 6 × 4 = 24 A triangle is half of a matching parallelogram. Divide by two. A = 24 ÷ 2 = 12 cm²",
           "std": "6.G.A.1",
           "family": "triangle",
           "level": 2,
@@ -31989,6 +32063,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = (base × perpendicular height) ÷ 2",
             "Use the height that meets the base at a right angle. b = 6 cm; h = 4 cm",
             "Multiply base by perpendicular height. 6 × 4 = 24",
             "A triangle is half of a matching parallelogram. Divide by two. A = 24 ÷ 2 = 12 cm²"
@@ -31998,7 +32073,7 @@
         {
           "q": "A rectangular prism has length 2 cm, width 4 cm, and height 5 cm. Find its volume.",
           "a": "40 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 2 × 4 = 8 cm² Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³ Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 2 × 4 = 8 cm² Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³ Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³",
           "response_type": "Worked numerical example",
           "std": "6.G.A.2",
           "family": "volume",
@@ -32008,6 +32083,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 2 × 4 = 8 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³"
@@ -32231,7 +32307,7 @@
         {
           "q": "Find the area of the rectangle with vertices (-4, -2), (5, -2), (5, 4), and (-4, 4).",
           "a": "54 square units",
-          "steps": "Connect the vertices in order to make the rectangle. (-4, -2) → (5, -2) → (5, 4) → (-4, 4) → (-4, -2) Subtract x-coordinates to find the width. 5 − (-4) = 9 units Subtract y-coordinates to find the height. 4 − (-2) = 6 units Multiply the side lengths. A = 9 × 6 = 54 square units",
+          "steps": "State the formula. Area = width × height Connect the vertices in order to make the rectangle. (-4, -2) → (5, -2) → (5, 4) → (-4, 4) → (-4, -2) Subtract x-coordinates to find the width. 5 − (-4) = 9 units Subtract y-coordinates to find the height. 4 − (-2) = 6 units Multiply the side lengths. A = 9 × 6 = 54 square units",
           "std": "6.G.A.3, 6.G.A.1",
           "family": "coordpoly",
           "level": 2,
@@ -32242,6 +32318,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Area = width × height",
             "Connect the vertices in order to make the rectangle. (-4, -2) → (5, -2) → (5, 4) → (-4, 4) → (-4, -2)",
             "Subtract x-coordinates to find the width. 5 − (-4) = 9 units",
             "Subtract y-coordinates to find the height. 4 − (-2) = 6 units",
@@ -32252,7 +32329,7 @@
         {
           "q": "A rectangular prism has length 3 cm, width 6 cm, and height 7 cm. Find its volume.",
           "a": "126 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 3 × 6 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³ Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 3 × 6 = 18 cm² Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³ Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³",
           "response_type": "Worked numerical example",
           "std": "6.G.A.2",
           "family": "volume",
@@ -32262,6 +32339,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 3 × 6 = 18 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 18 × 7 = 126 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 3 × 6 × 7 = 126 cm³"
@@ -33087,7 +33165,7 @@
         {
           "q": "Reading times are 3, 4, 4, 5, 5, 6 minutes. Find the mean and report the observation count and units.",
           "a": "n = 6; mean = 9/2 minutes",
-          "steps": "Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Interpret the mean as an equal share. 27 total minutes shared by 6 students gives 9/2 minutes each",
+          "steps": "State the formula. Mean = sum of observations ÷ number of observations Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Interpret the mean as an equal share. 27 total minutes shared by 6 students gives 9/2 minutes each",
           "std": "6.SP.B.5a, 6.SP.B.5b, 6.SP.B.5c",
           "family": "mean",
           "level": 2,
@@ -33095,6 +33173,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ number of observations",
             "Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27",
             "Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes",
             "Interpret the mean as an equal share. 27 total minutes shared by 6 students gives 9/2 minutes each"
@@ -33104,7 +33183,7 @@
         {
           "q": "Reading times are 4, 5, 5, 6, 6, 15 minutes. Find the median.",
           "a": "11/2 minutes",
-          "steps": "There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes",
+          "steps": "State the formula. Median of an even-sized list = (lower middle value + upper middle value) ÷ 2 There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes",
           "response_type": "Worked numerical example",
           "options": [],
           "std": "6.SP.B.5c",
@@ -33113,6 +33192,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Median of an even-sized list = (lower middle value + upper middle value) ÷ 2",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6",
             "Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes"
           ]
@@ -33578,7 +33658,7 @@
         {
           "q": "Reading times are 3, 4, 4, 5, 5, 6 minutes. Find the five-number summary and IQR.",
           "a": "Five-number summary (3, 4, 9/2, 5, 6); IQR 1 minutes; range 3 minutes",
-          "steps": "There are six observations, so the middle positions are 3 and 4. position 3 = 4; position 4 = 5 Average the two middle values. median = (4 + 5) ÷ 2 = 9/2 minutes Find the median of the lower three observations. lower half: 3, 4, 4 → Q1 = 4 Find the median of the upper three observations. upper half: 5, 5, 6 → Q3 = 5 Subtract to measure the span of the middle half. IQR = 5 − 4 = 1 minutes The range uses the smallest and largest observations. range = 6 − 3 = 3 minutes",
+          "steps": "State the formula. IQR = Q3 − Q1 There are six observations, so the middle positions are 3 and 4. position 3 = 4; position 4 = 5 Average the two middle values. median = (4 + 5) ÷ 2 = 9/2 minutes Find the median of the lower three observations. lower half: 3, 4, 4 → Q1 = 4 Find the median of the upper three observations. upper half: 5, 5, 6 → Q3 = 5 Subtract to measure the span of the middle half. IQR = 5 − 4 = 1 minutes The range uses the smallest and largest observations. range = 6 − 3 = 3 minutes",
           "std": "6.SP.B.4, 6.SP.B.5c",
           "family": "boxplot",
           "level": 2,
@@ -33588,6 +33668,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 4; position 4 = 5",
             "Average the two middle values. median = (4 + 5) ÷ 2 = 9/2 minutes",
             "Find the median of the lower three observations. lower half: 3, 4, 4 → Q1 = 4",
@@ -33600,7 +33681,7 @@
         {
           "q": "Reading times are 4, 5, 5, 6, 6, 15 minutes. Find the five-number summary and IQR.",
           "a": "Five-number summary (4, 5, 11/2, 6, 15); IQR 1 minutes; range 11 minutes",
-          "steps": "There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes The range uses the smallest and largest observations. range = 15 − 4 = 11 minutes",
+          "steps": "State the formula. IQR = Q3 − Q1 There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes The range uses the smallest and largest observations. range = 15 − 4 = 11 minutes",
           "response_type": "Worked numerical example",
           "diagram": "numberline",
           "std": "6.SP.B.4, 6.SP.B.5c",
@@ -33611,6 +33692,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6",
             "Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes",
             "Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5",
@@ -33854,7 +33936,7 @@
         {
           "q": "Reading times are 6, 7, 7, 8, 8, 17 minutes. Find the five-number summary and IQR.",
           "a": "Five-number summary (6, 7, 15/2, 8, 17); IQR 1 minutes; range 11 minutes",
-          "steps": "There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes The range uses the smallest and largest observations. range = 17 − 6 = 11 minutes",
+          "steps": "State the formula. IQR = Q3 − Q1 There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes The range uses the smallest and largest observations. range = 17 − 6 = 11 minutes",
           "response_type": "Worked numerical example",
           "diagram": "numberline",
           "std": "6.SP.B.4, 6.SP.B.5c",
@@ -33865,6 +33947,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8",
             "Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes",
             "Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7",
@@ -34335,7 +34418,7 @@
         {
           "q": "Reading times are 5, 6, 6, 7, 7, 8 minutes. Find Q1, Q3, IQR, and range.",
           "a": "Five-number summary (5, 6, 13/2, 7, 8); IQR 1 minutes; range 3 minutes",
-          "steps": "There are six observations, so the middle positions are 3 and 4. position 3 = 6; position 4 = 7 Average the two middle values. median = (6 + 7) ÷ 2 = 13/2 minutes Find the median of the lower three observations. lower half: 5, 6, 6 → Q1 = 6 Find the median of the upper three observations. upper half: 7, 7, 8 → Q3 = 7 Subtract to measure the span of the middle half. IQR = 7 − 6 = 1 minutes The range uses the smallest and largest observations. range = 8 − 5 = 3 minutes",
+          "steps": "State the formula. IQR = Q3 − Q1; range = maximum − minimum There are six observations, so the middle positions are 3 and 4. position 3 = 6; position 4 = 7 Average the two middle values. median = (6 + 7) ÷ 2 = 13/2 minutes Find the median of the lower three observations. lower half: 5, 6, 6 → Q1 = 6 Find the median of the upper three observations. upper half: 7, 7, 8 → Q3 = 7 Subtract to measure the span of the middle half. IQR = 7 − 6 = 1 minutes The range uses the smallest and largest observations. range = 8 − 5 = 3 minutes",
           "std": "6.SP.A.3, 6.SP.B.5c",
           "family": "iqr",
           "level": 2,
@@ -34343,6 +34426,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1; range = maximum − minimum",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 6; position 4 = 7",
             "Average the two middle values. median = (6 + 7) ÷ 2 = 13/2 minutes",
             "Find the median of the lower three observations. lower half: 5, 6, 6 → Q1 = 6",
@@ -34355,7 +34439,7 @@
         {
           "q": "Reading times are 6, 7, 7, 8, 8, 17 minutes. Find Q1, Q3, IQR, and range.",
           "a": "Five-number summary (6, 7, 15/2, 8, 17); IQR 1 minutes; range 11 minutes",
-          "steps": "There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes The range uses the smallest and largest observations. range = 17 − 6 = 11 minutes",
+          "steps": "State the formula. IQR = Q3 − Q1; range = maximum − minimum There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes The range uses the smallest and largest observations. range = 17 − 6 = 11 minutes",
           "response_type": "Worked numerical example",
           "std": "6.SP.A.3, 6.SP.B.5c",
           "family": "iqr",
@@ -34363,6 +34447,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1; range = maximum − minimum",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8",
             "Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes",
             "Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7",
@@ -34562,7 +34647,7 @@
         {
           "q": "Reading times are 3, 4, 4, 5, 5, 6 minutes. Find the mean and mean absolute deviation (MAD).",
           "a": "mean 9/2 minutes; MAD 5/6 minutes",
-          "steps": "Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Interpret the typical distance from the mean. reading times are an average of 5/6 minutes from the mean",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Interpret the typical distance from the mean. reading times are an average of 5/6 minutes from the mean",
           "std": "6.SP.B.5c",
           "family": "mad",
           "level": 2,
@@ -34570,6 +34655,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27",
             "Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes",
             "Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2",
@@ -34581,7 +34667,7 @@
         {
           "q": "Reading times are 4, 5, 5, 6, 6, 15 minutes. Find the mean and mean absolute deviation (MAD).",
           "a": "mean 41/6 minutes; MAD 49/18 minutes",
-          "steps": "Add every observation once. 4 + 5 + 5 + 6 + 6 + 15 = 41 Divide by the number of observations. mean = 41 ÷ 6 = 41/6 minutes Find each observation’s absolute distance from the mean. distances: 17/6, 11/6, 11/6, 5/6, 5/6, 49/6 Average the distances. MAD = 49/3 ÷ 6 = 49/18 minutes Interpret the typical distance from the mean. reading times are an average of 49/18 minutes from the mean",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Add every observation once. 4 + 5 + 5 + 6 + 6 + 15 = 41 Divide by the number of observations. mean = 41 ÷ 6 = 41/6 minutes Find each observation’s absolute distance from the mean. distances: 17/6, 11/6, 11/6, 5/6, 5/6, 49/6 Average the distances. MAD = 49/3 ÷ 6 = 49/18 minutes Interpret the typical distance from the mean. reading times are an average of 49/18 minutes from the mean",
           "response_type": "Worked numerical example",
           "std": "6.SP.B.5c",
           "family": "mad",
@@ -34589,6 +34675,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Add every observation once. 4 + 5 + 5 + 6 + 6 + 15 = 41",
             "Divide by the number of observations. mean = 41 ÷ 6 = 41/6 minutes",
             "Find each observation’s absolute distance from the mean. distances: 17/6, 11/6, 11/6, 5/6, 5/6, 49/6",
@@ -34787,7 +34874,7 @@
         {
           "q": "Reading times are 5, 6, 6, 7, 7, 8 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2 Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39 Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2 Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39 Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
           "std": "6.SP.B.5d",
           "family": "centerchoice",
           "level": 2,
@@ -34795,6 +34882,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2",
             "Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39",
             "Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes",
@@ -34807,7 +34895,7 @@
         {
           "q": "Reading times are 6, 7, 7, 8, 8, 17 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The high value 17 lengthens the right tail. Median 15/2 minutes and IQR 1 minutes describe the middle of this group.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 6, 7, 7, 8, 8, 17; last gap = 17 − 8 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 17 lengthens the right tail. Median 15/2 minutes and IQR 1 minutes describe the middle of this group.",
+          "steps": "State the formula. IQR = Q3 − Q1 Examine the plotted data for balance, clusters, and unusual values. 6, 7, 7, 8, 8, 17; last gap = 17 − 8 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 17 lengthens the right tail. Median 15/2 minutes and IQR 1 minutes describe the middle of this group.",
           "response_type": "Worked numerical example",
           "std": "6.SP.B.5d",
           "family": "centerchoice",
@@ -34815,6 +34903,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "Examine the plotted data for balance, clusters, and unusual values. 6, 7, 7, 8, 8, 17; last gap = 17 − 8 = 9 minutes",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8",
             "Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes",
@@ -35016,7 +35105,7 @@
         {
           "q": "Reading times are 3, 4, 4, 5, 5, 6 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The data are roughly symmetric. Mean 9/2 minutes and MAD 5/6 minutes are reasonable summaries.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 3, 4, 4, 5, 5, 6; endpoints are equally far from 9/2: 9/2 − 3 = 3/2, and 6 − 9/2 = 3/2 Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 9/2 minutes and MAD 5/6 minutes are reasonable summaries.",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Examine the plotted data for balance, clusters, and unusual values. 3, 4, 4, 5, 5, 6; endpoints are equally far from 9/2: 9/2 − 3 = 3/2, and 6 − 9/2 = 3/2 Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 9/2 minutes and MAD 5/6 minutes are reasonable summaries.",
           "std": "6.SP.B.5d",
           "family": "centerchoice",
           "level": 2,
@@ -35024,6 +35113,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Examine the plotted data for balance, clusters, and unusual values. 3, 4, 4, 5, 5, 6; endpoints are equally far from 9/2: 9/2 − 3 = 3/2, and 6 − 9/2 = 3/2",
             "Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27",
             "Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes",
@@ -35036,7 +35126,7 @@
         {
           "q": "Reading times are 4, 5, 5, 6, 6, 15 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
+          "steps": "State the formula. IQR = Q3 − Q1 Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
           "response_type": "Worked numerical example",
           "std": "6.SP.A.2, 6.SP.A.3",
           "family": "distribution",
@@ -35046,6 +35136,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6",
             "Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes",
@@ -35258,7 +35349,7 @@
         {
           "q": "Reading times are 5, 6, 6, 7, 7, 8 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2 Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39 Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2 Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39 Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
           "std": "6.SP.A.2, 6.SP.A.3",
           "family": "distribution",
           "level": 2,
@@ -35268,6 +35359,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2",
             "Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39",
             "Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes",
@@ -35280,7 +35372,7 @@
         {
           "q": "Reading times are 6, 7, 7, 8, 8, 17 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The high value 17 lengthens the right tail. Median 15/2 minutes and IQR 1 minutes describe the middle of this group.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 6, 7, 7, 8, 8, 17; last gap = 17 − 8 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 17 lengthens the right tail. Median 15/2 minutes and IQR 1 minutes describe the middle of this group.",
+          "steps": "State the formula. IQR = Q3 − Q1 Examine the plotted data for balance, clusters, and unusual values. 6, 7, 7, 8, 8, 17; last gap = 17 − 8 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8 Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes Find the median of the lower three observations. lower half: 6, 7, 7 → Q1 = 7 Find the median of the upper three observations. upper half: 8, 8, 17 → Q3 = 8 Subtract to measure the span of the middle half. IQR = 8 − 7 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 17 lengthens the right tail. Median 15/2 minutes and IQR 1 minutes describe the middle of this group.",
           "response_type": "Worked numerical example",
           "std": "6.SP.A.2, 6.SP.A.3",
           "family": "distribution",
@@ -35290,6 +35382,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "Examine the plotted data for balance, clusters, and unusual values. 6, 7, 7, 8, 8, 17; last gap = 17 − 8 = 9 minutes",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 7; position 4 = 8",
             "Average the two middle values. median = (7 + 8) ÷ 2 = 15/2 minutes",
@@ -35512,7 +35605,7 @@
         {
           "q": "Reading times are 3, 4, 4, 5, 5, 6 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The data are roughly symmetric. Mean 9/2 minutes and MAD 5/6 minutes are reasonable summaries.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 3, 4, 4, 5, 5, 6; endpoints are equally far from 9/2: 9/2 − 3 = 3/2, and 6 − 9/2 = 3/2 Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 9/2 minutes and MAD 5/6 minutes are reasonable summaries.",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Examine the plotted data for balance, clusters, and unusual values. 3, 4, 4, 5, 5, 6; endpoints are equally far from 9/2: 9/2 − 3 = 3/2, and 6 − 9/2 = 3/2 Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27 Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 9/2 minutes and MAD 5/6 minutes are reasonable summaries.",
           "std": "6.SP.B.5a, 6.SP.B.5b, 6.SP.B.5c, 6.SP.B.5d",
           "family": "summary",
           "level": 2,
@@ -35520,6 +35613,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Examine the plotted data for balance, clusters, and unusual values. 3, 4, 4, 5, 5, 6; endpoints are equally far from 9/2: 9/2 − 3 = 3/2, and 6 − 9/2 = 3/2",
             "Add every observation once. 3 + 4 + 4 + 5 + 5 + 6 = 27",
             "Divide by the number of observations. mean = 27 ÷ 6 = 9/2 minutes",
@@ -35532,7 +35626,7 @@
         {
           "q": "Reading times are 4, 5, 5, 6, 6, 15 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
+          "steps": "State the formula. IQR = Q3 − Q1 Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
           "response_type": "Worked numerical example",
           "std": "6.SP.B.5a, 6.SP.B.5b, 6.SP.B.5c, 6.SP.B.5d",
           "family": "summary",
@@ -35540,6 +35634,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6",
             "Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes",
@@ -35740,7 +35835,7 @@
         {
           "q": "Group A reading times are 5, 6, 6, 7, 7, 8 minutes. Group B times are 9, 10, 10, 11, 11, 12 minutes. Compare medians and IQRs.",
           "a": "B has the higher median by 4 minutes. Both groups have IQR 1 minutes.",
-          "steps": "Order both groups and identify the two middle values. A middle values: 6, 7; B: 10, 11 Average the middle two values in each group. A median = (6 + 7) ÷ 2 = 13/2; B median = 21/2 Subtract each group’s lower quartile from its upper quartile. A IQR = 7 − 6 = 1; B IQR = 11 − 10 = 1 Interpret center and consistency in minutes. B is typically 4 minutes higher; both middle halves span 1 minutes",
+          "steps": "State the formula. Median = average of the two middle values here; IQR = Q3 − Q1 Order both groups and identify the two middle values. A middle values: 6, 7; B: 10, 11 Average the middle two values in each group. A median = (6 + 7) ÷ 2 = 13/2; B median = 21/2 Subtract each group’s lower quartile from its upper quartile. A IQR = 7 − 6 = 1; B IQR = 11 − 10 = 1 Interpret center and consistency in minutes. B is typically 4 minutes higher; both middle halves span 1 minutes",
           "std": "6.SP.A.2, 6.SP.B.5d",
           "family": "comparedata",
           "level": 2,
@@ -35750,6 +35845,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Median = average of the two middle values here; IQR = Q3 − Q1",
             "Order both groups and identify the two middle values. A middle values: 6, 7; B: 10, 11",
             "Average the middle two values in each group. A median = (6 + 7) ÷ 2 = 13/2; B median = 21/2",
             "Subtract each group’s lower quartile from its upper quartile. A IQR = 7 − 6 = 1; B IQR = 11 − 10 = 1",
@@ -35760,7 +35856,7 @@
         {
           "q": "Group A reading times are 6, 7, 7, 8, 8, 17 minutes. Group B times are 11, 12, 12, 13, 13, 22 minutes. Compare medians and IQRs.",
           "a": "B has the higher median by 5 minutes. Both groups have IQR 1 minutes.",
-          "steps": "Order both groups and identify the two middle values. A middle values: 7, 8; B: 12, 13 Average the middle two values in each group. A median = (7 + 8) ÷ 2 = 15/2; B median = 25/2 Subtract each group’s lower quartile from its upper quartile. A IQR = 8 − 7 = 1; B IQR = 13 − 12 = 1 Interpret center and consistency in minutes. B is typically 5 minutes higher; both middle halves span 1 minutes",
+          "steps": "State the formula. Median = average of the two middle values here; IQR = Q3 − Q1 Order both groups and identify the two middle values. A middle values: 7, 8; B: 12, 13 Average the middle two values in each group. A median = (7 + 8) ÷ 2 = 15/2; B median = 25/2 Subtract each group’s lower quartile from its upper quartile. A IQR = 8 − 7 = 1; B IQR = 13 − 12 = 1 Interpret center and consistency in minutes. B is typically 5 minutes higher; both middle halves span 1 minutes",
           "response_type": "Worked numerical example",
           "std": "6.SP.A.2, 6.SP.B.5d",
           "family": "comparedata",
@@ -35770,6 +35866,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Median = average of the two middle values here; IQR = Q3 − Q1",
             "Order both groups and identify the two middle values. A middle values: 7, 8; B: 12, 13",
             "Average the middle two values in each group. A median = (7 + 8) ÷ 2 = 15/2; B median = 25/2",
             "Subtract each group’s lower quartile from its upper quartile. A IQR = 8 − 7 = 1; B IQR = 13 − 12 = 1",
@@ -36007,7 +36104,7 @@
         {
           "q": "Reading times are 4, 5, 5, 6, 6, 15 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
+          "steps": "State the formula. IQR = Q3 − Q1 Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6 Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes Find the median of the lower three observations. lower half: 4, 5, 5 → Q1 = 5 Find the median of the upper three observations. upper half: 6, 6, 15 → Q3 = 6 Subtract to measure the span of the middle half. IQR = 6 − 5 = 1 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The high value 15 lengthens the right tail. Median 11/2 minutes and IQR 1 minutes describe the middle of this group.",
           "response_type": "Worked numerical example",
           "std": "6.SP.B.5a, 6.SP.B.5b, 6.SP.B.5c, 6.SP.B.5d",
           "family": "summary",
@@ -36015,6 +36112,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. IQR = Q3 − Q1",
             "Examine the plotted data for balance, clusters, and unusual values. 4, 5, 5, 6, 6, 15; last gap = 15 − 6 = 9 minutes",
             "There are six observations, so the middle positions are 3 and 4. position 3 = 5; position 4 = 6",
             "Average the two middle values. median = (5 + 6) ÷ 2 = 11/2 minutes",
@@ -36902,7 +37000,7 @@
         {
           "q": "84 is what percent of 140?",
           "a": "60%",
-          "steps": "Identify the part and reference whole. part = 84; whole = 140 Divide part by whole. 84 ÷ 140 = 0.6 Multiply the decimal by 100 to express the rate per 100. 0.6 × 100 = 60 Attach the percent sign and check. 60% of 140 = 84",
+          "steps": "State the formula. Part/Whole = %/100 Substitute the part and whole. Use p for the unknown percent number. 84/140 = p/100 Divide part by whole. 84 ÷ 140 = 0.6 Multiply both sides by 100 to find the percent number. p = 0.6 × 100 = 60 Attach the percent sign and check. 60% of 140 = 84",
           "response_type": "Worked numerical example",
           "std": "6.RP.A.3c",
           "family": "prate",
@@ -36912,9 +37010,10 @@
           ],
           "original": true,
           "worked_steps": [
-            "Identify the part and reference whole. part = 84; whole = 140",
+            "State the formula. Part/Whole = %/100",
+            "Substitute the part and whole. Use p for the unknown percent number. 84/140 = p/100",
             "Divide part by whole. 84 ÷ 140 = 0.6",
-            "Multiply the decimal by 100 to express the rate per 100. 0.6 × 100 = 60",
+            "Multiply both sides by 100 to find the percent number. p = 0.6 × 100 = 60",
             "Attach the percent sign and check. 60% of 140 = 84"
           ],
           "options": []
@@ -37133,7 +37232,7 @@
         {
           "q": "Find the distance between A(-2, 3) and B(4, 3).",
           "a": "6 units",
-          "steps": "The y-coordinates match, so the segment is horizontal. y = 3 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-2)| Evaluate the distance in units. d = 6 units",
+          "steps": "State the formula. Distance = |difference in the coordinate that changes| The y-coordinates match, so the segment is horizontal. y = 3 at both endpoints Subtract the x-coordinates and take the absolute value. d = |4 − (-2)| Evaluate the distance in units. d = 6 units",
           "std": "6.NS.C.8",
           "family": "distance",
           "level": 2,
@@ -37144,6 +37243,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Distance = |difference in the coordinate that changes|",
             "The y-coordinates match, so the segment is horizontal. y = 3 at both endpoints",
             "Subtract the x-coordinates and take the absolute value. d = |4 − (-2)|",
             "Evaluate the distance in units. d = 6 units"
@@ -37153,7 +37253,7 @@
         {
           "q": "A rectangular prism has length 2 cm, width 4 cm, and height 5 cm. Find its volume.",
           "a": "40 cm³",
-          "steps": "Find the area of one base layer. B = l × w = 2 × 4 = 8 cm² Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³ Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³",
+          "steps": "State the formula. Volume = length × width × height = base area × height Find the area of one base layer. B = l × w = 2 × 4 = 8 cm² Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³ Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³",
           "response_type": "Worked numerical example",
           "std": "6.G.A.2",
           "family": "volume",
@@ -37163,6 +37263,7 @@
           ],
           "original": true,
           "worked_steps": [
+            "State the formula. Volume = length × width × height = base area × height",
             "Find the area of one base layer. B = l × w = 2 × 4 = 8 cm²",
             "Multiply the base area by the height to include every layer. V = B × h = 8 × 5 = 40 cm³",
             "Check by multiplying all three edge lengths. V = l × w × h = 2 × 4 × 5 = 40 cm³"
@@ -37381,7 +37482,7 @@
         {
           "q": "Reading times are 5, 6, 6, 7, 7, 8 minutes. Choose suitable center and spread measures and summarize the distribution.",
           "a": "The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
-          "steps": "Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2 Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39 Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2 Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39 Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes Find each observation’s absolute distance from the mean. distances: 3/2, 1/2, 1/2, 1/2, 1/2, 3/2 Average the distances. MAD = 5 ÷ 6 = 5/6 minutes Report the observation count, attribute, units, and interpretation. 6 students; reading time in minutes. The data are roughly symmetric. Mean 13/2 minutes and MAD 5/6 minutes are reasonable summaries.",
           "std": "6.SP.B.5a, 6.SP.B.5b, 6.SP.B.5c, 6.SP.B.5d",
           "family": "summary",
           "level": 2,
@@ -37389,6 +37490,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Examine the plotted data for balance, clusters, and unusual values. 5, 6, 6, 7, 7, 8; endpoints are equally far from 13/2: 13/2 − 5 = 3/2, and 8 − 13/2 = 3/2",
             "Add every observation once. 5 + 6 + 6 + 7 + 7 + 8 = 39",
             "Divide by the number of observations. mean = 39 ÷ 6 = 13/2 minutes",
@@ -37401,7 +37503,7 @@
         {
           "q": "Reading times are 6, 7, 7, 8, 8, 17 minutes. Find the mean and mean absolute deviation (MAD).",
           "a": "mean 53/6 minutes; MAD 49/18 minutes",
-          "steps": "Add every observation once. 6 + 7 + 7 + 8 + 8 + 17 = 53 Divide by the number of observations. mean = 53 ÷ 6 = 53/6 minutes Find each observation’s absolute distance from the mean. distances: 17/6, 11/6, 11/6, 5/6, 5/6, 49/6 Average the distances. MAD = 49/3 ÷ 6 = 49/18 minutes Interpret the typical distance from the mean. reading times are an average of 49/18 minutes from the mean",
+          "steps": "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count Add every observation once. 6 + 7 + 7 + 8 + 8 + 17 = 53 Divide by the number of observations. mean = 53 ÷ 6 = 53/6 minutes Find each observation’s absolute distance from the mean. distances: 17/6, 11/6, 11/6, 5/6, 5/6, 49/6 Average the distances. MAD = 49/3 ÷ 6 = 49/18 minutes Interpret the typical distance from the mean. reading times are an average of 49/18 minutes from the mean",
           "response_type": "Worked numerical example",
           "std": "6.SP.B.5c",
           "family": "mad",
@@ -37409,6 +37511,7 @@
           "aasa_items": [],
           "original": true,
           "worked_steps": [
+            "State the formula. Mean = sum of observations ÷ count; MAD = sum of absolute deviations ÷ count",
             "Add every observation once. 6 + 7 + 7 + 8 + 8 + 17 = 53",
             "Divide by the number of observations. mean = 53 ÷ 6 = 53/6 minutes",
             "Find each observation’s absolute distance from the mean. distances: 17/6, 11/6, 11/6, 5/6, 5/6, 49/6",
