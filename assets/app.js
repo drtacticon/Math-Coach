@@ -47,7 +47,7 @@
     let exampleData;
     let loading;
     const script = document.currentScript;
-    const exampleUrl = new URL('practice-examples.json?v=envision-aasa-20261106', script.src);
+    const exampleUrl = new URL('practice-examples.json?v=numerical-methods-2', script.src);
     function paragraph(text, className) {
       const p = document.createElement('p');
       p.textContent = text;
@@ -72,10 +72,19 @@
         heading.textContent = example.title;
         const label = paragraph('SIMILAR QUESTION · DIFFERENT NUMBERS OR CONTEXT', 'eyebrow');
         const question = paragraph(example.question, 'practice-help-question');
+        if (example.question_html) question.innerHTML = example.question_html;
+        const topic = paragraph(`${example.topic || ''} · ${example.response_type || 'Worked method'}`, 'practice-help-tip');
+        const tip = paragraph('Now use the same method on your classwork question.', 'practice-help-tip');
+        if (example.worked_html) {
+          const worked = document.createElement('div');
+          worked.className = 'workbook-example popup-worked-method';
+          worked.innerHTML = example.worked_html;
+          content.replaceChildren(label, topic, question, worked, tip);
+          return;
+        }
         const choices = document.createElement('div');
         choices.className = 'practice-help-choices';
         for (const option of example.options || []) choices.append(paragraph(`${option.label}. ${option.text}`));
-        const topic = paragraph(`${example.topic || ''} · ${example.response_type || 'Worked method'}`, 'practice-help-tip');
         const steps = document.createElement('ol');
         steps.className = 'practice-help-steps';
         for (const step of example.steps) {
@@ -84,7 +93,6 @@
           steps.append(li);
         }
         const answer = paragraph(`Answer: ${example.answer}`, 'practice-help-answer');
-        const tip = paragraph('Now use the same method on your classwork question.', 'practice-help-tip');
         content.replaceChildren(label, topic, question, choices, steps, answer, tip);
       } catch (_) {
         const retry = document.createElement('button');

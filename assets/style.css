@@ -18,3 +18,86 @@
 .brand-mark{font-size:0!important}
 .lesson-home-brand{display:flex;align-items:center;justify-content:center;gap:9px;width:max-content;max-width:100%;margin:0 auto 5px;text-decoration:none;text-align:left;font-family:Manrope,Arial,sans-serif;font-size:14px;font-weight:800;line-height:1.35}.lesson-home-brand img{display:block;flex-shrink:0;width:46px;height:46px}.lesson-home-brand strong{display:block;font:700 11px "DM Sans",Arial,sans-serif;color:var(--forest);margin-top:2px;white-space:nowrap}.lesson-home-brand small{display:block;font:10px "DM Sans",Arial,sans-serif;color:var(--muted);margin-top:2px}.lesson-nav .mini-brand{font:600 11px "DM Sans",Arial,sans-serif}.lesson-nav .nav-center select{margin-top:5px}:root{scroll-padding-top:155px}@media(max-width:600px){.lesson-home-brand{font-size:12px;gap:6px}.lesson-home-brand img{width:36px;height:36px}.lesson-home-brand strong{font-size:10px}.lesson-home-brand small{font-size:9px}}
 html:not([data-mode=teacher]) [data-teacher-only],html:not([data-mode=teacher]) body[data-course-view=assessment]>*:not(script){display:none!important}.teacher-toggle,.practice-links a{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:6px 10px;background:white;color:var(--forest);font-weight:700;text-decoration:none;cursor:pointer;font-size:12px}.practice-header{display:flex;align-items:center;justify-content:center;gap:16px;padding:10px}.practice-header .lesson-home-brand{margin:0}.practice-links{display:flex;flex-wrap:wrap;gap:8px}.problems textarea{width:100%;border:1px solid var(--line);border-radius:6px;padding:8px;font:inherit}.nav-center .teacher-toggle{margin-bottom:5px}.home-nav nav{flex-wrap:wrap;justify-content:flex-end}.home-nav nav .teacher-toggle{white-space:nowrap}
+.teacher-print-frame{position:fixed;left:-10000px;top:0;width:816px;height:1056px;border:0}
+
+.test-selection-actions{display:flex;flex-wrap:wrap;gap:8px;padding:18px 26px;border-bottom:1px solid var(--line)}
+.test-question-selection{display:grid;gap:10px;padding:18px 26px}
+.test-question-choice{display:flex;align-items:flex-start;gap:14px;padding:15px;border:1px solid var(--line);border-radius:8px;background:white;cursor:pointer}
+.test-question-choice:has(input:checked){border-color:#7b9562;background:#f1f5e7}
+.test-question-choice>input{flex-shrink:0;width:20px;height:20px;margin:2px 0;accent-color:var(--forest)}
+.test-question-choice strong{display:block;margin-bottom:6px;font-size:13px}
+.test-question-choice>span>span{font-size:14px;line-height:1.6}
+.test-selection-footer{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:16px 26px;border-top:1px solid var(--line);background:var(--paper)}
+.test-selection-footer p{margin:0;font-size:13px;color:var(--muted)}
+.test-selection-footer .practice-help-button::before{content:none}
+.test-selection-footer button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:600px){.test-selection-actions,.test-question-selection,.test-selection-footer{padding:16px}.test-selection-footer{flex-wrap:wrap}}
+
+/* Worked methods pair each instruction with the calculation it explains. */
+.workbook-example {
+  --method-blue: #17628b;
+  --method-orange: #9c491b;
+  --method-green: #206748;
+  --method-purple: #754397;
+  padding: 26px;
+  border-top: 4px solid var(--forest);
+}
+.workbook-example .method-question { font-size: 20px; line-height: 1.7; font-weight: 650; margin: 12px 0; }
+.workbook-example .method-rule { font-size: 15px; line-height: 1.7; color: var(--muted); margin: 0 0 22px; }
+.method-first { color: var(--method-blue, #17628b); font-weight: 650; }
+.method-second { color: var(--method-orange, #9c491b); font-weight: 650; }
+.method-change { color: var(--method-purple, #754397); font-weight: 650; }
+.method-answer { color: var(--method-green, #206748); font-weight: 700; }
+.method-fraction { display: inline-flex; flex-direction: column; align-items: stretch; vertical-align: middle; text-align: center; line-height: 1.25; margin: 0 .12em; font-variant-numeric: tabular-nums; }
+.method-fraction > span { display: block; padding: .05em .18em; }
+.method-fraction > span:first-child { border-bottom: 1.5px solid currentColor; }
+.method-model { margin: 22px 0; padding: 18px; border: 1px solid #dfe6e2; border-radius: 8px; background: #f7faf8; }
+.method-model figcaption { margin-bottom: 14px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+.method-model svg { display: block; width: min(100%, 560px); max-height: 360px; height: auto; margin: 0 auto; }
+.method-table-wrap { max-width: 100%; overflow-x: auto; }
+.method-model table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+.method-model th, .method-model td { padding: 10px 12px; border: 1px solid #cddbd3; text-align: center; }
+.method-model th { background: #e5eef4; color: #164c68; }
+.method-model th:nth-child(2), .method-model td:nth-child(2) { color: var(--method-blue); }
+.method-model th:nth-child(3), .method-model td:nth-child(3) { color: var(--method-orange); }
+.method-stack { width: max-content; max-width: 100%; margin: 0 auto; padding: 12px 20px; font: 24px/1.55 'Courier New', monospace; font-variant-numeric: tabular-nums; }
+.method-stack > div { white-space: pre; }
+.method-stack .stack-rule { border-bottom: 1.5px solid #60716b; }
+.method-stack .stack-answer { border-top: 1.5px solid #60716b; }
+.method-long-division { width: max-content; max-width: 100%; overflow-x: auto; margin: 0 auto; font: 20px/1.5 'Courier New', monospace; color: #173e38; }
+.workbook-example .method-solution { line-height: 1.5; }
+.method-solution h3 { font-size: 17px; margin: 2px 0 15px; }
+.method-solution .method-steps { list-style: none; margin: 0; padding: 0; }
+.method-steps > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px; padding: 18px 0; border-top: 1px solid var(--line); }
+.method-step-label { display: block; color: var(--forest); font-size: 13px; font-weight: 800; margin-bottom: 7px; }
+.method-steps .method-instruction p { margin: 0; font-size: 15px; line-height: 1.65; }
+.method-calculation { align-self: center; padding: 13px 16px; border-left: 3px solid #99b7c8; background: #f0f5f8; border-radius: 0 6px 6px 0; font-size: 19px; line-height: 1.9; overflow-wrap: anywhere; }
+.method-solution .method-final { margin: 15px 0 0; padding: 14px 18px; border-left: 4px solid #367653; background: #eaf3ec; color: #174e32; font-size: 17px; line-height: 1.8; }
+.method-final b { margin-right: 8px; }
+.practice-help-content .popup-worked-method { padding: 0; border: 0; background: transparent; }
+.popup-worked-method .method-steps > li { grid-template-columns: 1fr; gap: 10px; }
+.popup-worked-method .method-calculation { width: 100%; }
+@media(max-width:650px) {
+  .workbook-example { padding: 18px; }
+  .workbook-example .method-question { font-size: 18px; }
+  .method-steps > li { grid-template-columns: 1fr; gap: 12px; }
+  .method-calculation { font-size: 17px; }
+  .method-model { padding: 12px; }
+  .method-model th, .method-model td { padding: 8px; }
+  .method-stack { font-size: 21px; }
+}
+@media print {
+  .workbook-example { break-inside: auto; }
+  .workbook-example .method-question { font-size: 14pt; break-after: avoid; }
+  .workbook-example .method-rule { font-size: 10.5pt; }
+  .method-model { margin: 12px 0; padding: 12px; }
+  .method-model, .method-steps > li, .method-final { break-inside: avoid; }
+  .method-steps { break-after: avoid; }
+  .method-steps > li:last-child { break-after: avoid; }
+  .method-final { break-before: avoid; }
+  .workbook-example, .method-calculation, .method-model, .method-final { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .method-steps > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 16px; padding: 10px 0; }
+  .method-calculation { font-size: 12pt; line-height: 1.6; }
+  .method-steps .method-instruction p { font-size: 10.5pt; }
+  .method-model svg { max-height: 2.6in; }
+}
