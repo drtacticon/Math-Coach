@@ -63,6 +63,8 @@ html:not([data-mode=teacher]) [data-teacher-only],html:not([data-mode=teacher]) 
 .method-stack { width: max-content; max-width: 100%; margin: 0 auto; padding: 12px 20px; font: 24px/1.55 'Courier New', monospace; font-variant-numeric: tabular-nums; }
 .method-stack > div { white-space: pre; }
 .method-stack .stack-rule { border-bottom: 1.5px solid #60716b; }
+.method-addition .stack-rule { border-bottom: 2px solid currentColor; }
+.method-active-digit { color: #b42318; font-weight: 800; }
 .method-stack .stack-answer { border-top: 1.5px solid #60716b; }
 .method-long-division { width: max-content; max-width: 100%; overflow-x: auto; margin: 0 auto; font: 20px/1.5 'Courier New', monospace; color: #173e38; }
 .workbook-example .method-solution { line-height: 1.5; }
